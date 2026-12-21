@@ -1,6 +1,6 @@
 # Innate Warp–Weft Architecture (IWWA)
 
-**Conceived and designed by Chen Yen Chih (Taiwan) (陳彥志), 2026-12-22**
+**Conceived and designed by Chen Yen Chih (Taiwan, ROC) (陳彥志), 2026-12-22**
 
 Full-sensory embodied experience with extended sensing.
 
@@ -32,4 +32,4 @@ This is a design specification with a mechanism-demonstration prototype, not a t
 
 ## License
 
-Documents: CC BY 4.0, attribution "Conceived and designed by Chen Yen Chih (Taiwan)" required. Code: Apache-2.0. The name "Innate Warp–Weft Architecture / 本能經緯架構" is not licensed for endorsement; forks must rename.
+Documents: CC BY 4.0, attribution "Conceived and designed by Chen Yen Chih (Taiwan, ROC)" required. Code: Apache-2.0. The name "Innate Warp–Weft Architecture / 本能經緯架構" is not licensed for endorsement; forks must rename.

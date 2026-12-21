@@ -1,6 +1,6 @@
 # 本能經緯架構 Innate Warp–Weft Architecture (IWWA)
 
-**構想與設計：陳彥志（Chen Yen Chih (Taiwan)），2026-12-22**
+**構想與設計：陳彥志（Chen Yen Chih (Taiwan, ROC)），2026-12-22**
 
 ## ▶ 驗證影片：三種 AI 接杯子
 
