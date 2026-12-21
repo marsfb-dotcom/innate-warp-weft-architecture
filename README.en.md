@@ -1,5 +1,7 @@
 # Innate Warp–Weft Architecture (IWWA)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505467.svg)](https://doi.org/10.5281/zenodo.25505467)
+
 **Conceived and designed by Chen Yen Chih (Taiwan, ROC) (陳彥志), 2026-12-22**
 
 Full-sensory embodied experience with extended sensing.

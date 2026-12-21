@@ -1,5 +1,7 @@
 # 本能經緯架構 Innate Warp–Weft Architecture (IWWA)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505467.svg)](https://doi.org/10.5281/zenodo.25505467)
+
 **構想與設計：陳彥志（Chen Yen Chih (Taiwan, ROC)），2026-12-22**
 
 ## ▶ 驗證影片：三種 AI 接杯子
