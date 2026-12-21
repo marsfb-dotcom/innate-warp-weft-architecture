@@ -7,6 +7,7 @@
 - SPEC_OVERVIEW 生物例子表述精確化（感官補償、膝蓋痛假說）。
 - PREREGISTRATION 補鎖定現況：尚未鎖定，不得宣稱已預註冊。
 - LICENSE-CODE 適用範圍明列 prototype/ 與 benchmark/。
+- H3 加難場景實驗（benchmark/h3_hard_scene.py）：連續多重退化＋跨感官衝突、可靠度自估、調參/測試種子分離；H3 在加難模擬場景通過，嶺迴歸仍贏 IWWA、先驗消融未證明貢獻，皆如實記錄於 REPORT_1.5。
 
 ## 1.4（2026-12-22）
 
