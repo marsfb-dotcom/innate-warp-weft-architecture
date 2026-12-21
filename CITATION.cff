@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "引用本架構時請標示構想與設計者陳彥志"
+title: "Innate Warp–Weft Architecture (IWWA): A Design Specification"
+authors:
+  - family-names: "Chen"
+    given-names: "Yen-Chih"
+    alias: "陳彥志"
+date-released: 2026-12-22
+version: "1.1"
+license: CC-BY-4.0
+abstract: "語言像2D平面、感官是3D立體；完整架構＝基因先天本能＋全感官交織體驗＋本人＋平面語言雙態協調。構想與設計：陳彥志。"
