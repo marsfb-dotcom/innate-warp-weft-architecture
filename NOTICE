@@ -1,7 +1,9 @@
 Innate Warp–Weft Architecture (IWWA)
-構想與設計：陳彥志 (Chen Yen Chih (Taiwan, ROC)), 2026-12-22
+構想與設計：陳彥志 (Chen Yen Chih (Taiwan, ROC)), 2026-12-22｜修訂 1.3
 
-文件採 CC BY 4.0 授權，使用須標示原作者陳彥志。
-程式碼採 Apache License 2.0 授權。
+文件：CC BY-NC 4.0（須署名，不得商業使用）。
+程式碼：PolyForm Noncommercial License 1.0.0（非商業免費，商業須授權）。
+商業授權洽詢：marsfb@gmail.com
+
 「本能經緯架構」與「Innate Warp–Weft Architecture」名稱保留予提出者，
-不授權他人冒用或背書；相容性認證由維護者陳彥志核定。
+不授權他人冒用或背書；分叉須改名；相容性認證須待商標註冊與一致性測試套件完成後由提出者核定。
