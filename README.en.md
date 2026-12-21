@@ -33,3 +33,13 @@ This is a design specification with a mechanism-demonstration prototype, not a t
 ## License
 
 Documents: CC BY 4.0, attribution "Conceived and designed by Chen Yen Chih (Taiwan, ROC)" required. Code: Apache-2.0. The name "Innate Warp–Weft Architecture / 本能經緯架構" is not licensed for endorsement; forks must rename.
+
+## Open Core
+
+This project is partially open source: **ideas spread freely; implementations and trust are commercial.**
+
+Open (CC BY 4.0 / Apache-2.0, attribution to Chen Yen Chih (Taiwan, ROC) required): full specification and theory, falsifiable claims H1–H21, minimal prototype, benchmark definitions.
+
+Reserved (not published, commercial license): advanced implementation modules (trained sensory encoders, efficient coordinator implementation, real-data prototype), enterprise deployment and performance tools, official certification test suite and mark, consulting and custom integration.
+
+Definition and evolution of the core theory remain with its designer, Chen Yen Chih (Taiwan, ROC). Contact the author for commercial collaboration.
