@@ -31,7 +31,7 @@
 - 程式碼：PolyForm Noncommercial License 1.0.0——**非商業用途免費**（研究、學習、個人專案、非營利組織等），**商業用途須取得授權**。
 - 想法本身不受著作權保護；授權約束的是文件、程式與名稱。
 
-**保留部分**（不公開，商業授權）：介面與參數規格、協調器實作、訓練配方與權重、真實資料版模型、企業整合工具、認證測試套件與「IWWA 相容」標章、顧問與客製整合。這些目前多數尚未發布。
+**保留部分**（不公開，商業授權）：進階／高效實作、訓練配方與權重、真實資料版模型、企業整合工具、認證測試套件與「IWWA 相容」標章、顧問與客製整合。這些目前多數尚未發布。
 
 **商業使用**（含公司內部商業用途、產品整合、收費服務）請洽：marsfb@gmail.com
 
@@ -41,7 +41,7 @@
 
 ## 文件
 
-`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意與結果）、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`README.en.md`
+`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`README.en.md`
 
 ## 引用
 

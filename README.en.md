@@ -8,13 +8,13 @@
 
 ## Evidence status (honest)
 
-Specification overview and preregistered claims H1–H21 are public. A numpy encoder prototype has run on **simulated** data only (masked-tactile prediction, coordinator ablation, ECE, 95% CIs). The cup-catching script is a mechanism illustration with assumed constants and is **not evidence**. Real-sensor experiments and comparisons with other multimodal models are **not done**. No claim of novelty is made for the component ideas.
+Specification overview and preregistered claims H1–H21 are public. A numpy encoder prototype and a small reproducible benchmark (`benchmark/`) have run on **simulated** data only (masked-tactile prediction, coordinator ablation, ECE, 95% CIs). A simple ridge regression given the same reliability signals matches or beats the IWWA coordinator, so the gain is attributed to using reliability information, not the architecture. The cup-catching script is a mechanism illustration with assumed constants and is **not evidence**. Real-sensor experiments and comparisons with other multimodal models are **not done**. No claim of novelty is made for the component ideas.
 
 ## License (source-available, not open source)
 
 - **Documents**: CC BY-NC 4.0 — read, share, adapt with attribution ("Conceived and designed by Chen Yen Chih (Taiwan, ROC)"); **no commercial use**.
 - **Code**: PolyForm Noncommercial License 1.0.0 — free for non-commercial use; **commercial use requires a license**.
-- **Reserved (not published)**: interface and parameter specification, coordinator implementation, training recipe and weights, real-data models, enterprise tools, certification suite and mark, consulting. Mostly not yet released.
+- **Reserved (not published)**: advanced/efficient implementations, training recipe and weights, real-data models, enterprise tools, certification suite and mark, consulting. Mostly not yet released.
 - The name is not licensed for endorsement; forks must rename. No certification is offered until a trademark is registered and a conformance suite exists.
 - Versions released before revision 1.3 remain under the licenses they were released with (CC BY 4.0 / Apache-2.0).
 
