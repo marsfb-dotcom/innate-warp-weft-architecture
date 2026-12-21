@@ -2,15 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505467.svg)](https://doi.org/10.5281/zenodo.25505467)
 
-**構想與設計：陳彥志（Chen Yen Chih (Taiwan, ROC)），2026-12-22｜修訂 1.3**
+**構想與設計：陳彥志（Chen Yen Chih (Taiwan, ROC)），2026-12-22｜修訂 1.4**
 
 > **一句話**：一套「可被檢驗」的感官整合設計，重點是讓系統知道每筆資訊是親眼所見還是推測而來，以及該信多少。它不是已訓練的模型，也不取代語言模型或世界模型，而是接在它們旁邊的感官層。
 
-## 為什麼叫「經緯」
+## 經緯是什麼
 
-- **經**＝縱向的時間與先天軸：先天先驗、身體圖式、記憶與價值錨點，是貫穿一生、不輕易變動的縱線。
-- **緯**＝橫向的感官交織：視、聽、嗅、味、觸、本體、前庭、內感，在每一刻互相推想、互相補償的橫線。
-- **經緯交織**＝先天與記憶的縱線，被當下全感官的橫線穿過，織出體驗。語言是織布機旁的符號通道，負責命名與協調，不取代布本身。
+**經**是縱線——先天先驗、身體圖式、記憶與價值錨點，貫穿一生、不輕易變動的時間與先天軸。**緯**是橫線——每一刻視、聽、嗅、味、觸、本體、前庭、內感互相推想與補償的感官交織。經緯交織，就是先天與記憶的縱線被當下全感官的橫線穿過，織出體驗。工程上：經＝跨時間攜帶的狀態，緯＝當下感官切片，交織＝狀態更新（緯穿過經、更新經），可消融驗證。語言既是織布機旁的符號通道，也織進布裡——命名會回頭改變情境詮釋，語言通道與具身通道雙向接地。
 
 ## 它想解決什麼
 
@@ -47,10 +45,8 @@
 
 ## 文件
 
-`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`README.en.md`
+`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`ROADMAP.md`、`SPEC.md`（修訂 1.2 完整規格，公開歷史版本存證）、架構介紹影片 `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4`（約 11 MB）、`README.en.md`
 
 ## 引用
 
 Chen, Y.-C. (2026). *Innate Warp–Weft Architecture (IWWA): A Design Specification*. 構想與設計：陳彥志.
-
-架構介紹影片：`5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4`（倉庫根目錄，約 11 MB）。

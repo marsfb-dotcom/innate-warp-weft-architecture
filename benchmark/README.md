@@ -1,6 +1,6 @@
 # IWWA-SimTouch-v0：遮觸覺跨感官預測小基準
 
-構想與設計：陳彥志 Chen Yen Chih (Taiwan, ROC)｜2026-12-22｜授權：PolyForm Noncommercial 1.0.0（非商業免費，商業須授權）
+構想與設計：陳彥志 Chen Yen Chih (Taiwan, ROC)｜2026-12-22｜授權：文件 CC BY-NC 4.0、程式 PolyForm Noncommercial 1.0.0（非商業免費，商業須授權 marsfb@gmail.com）
 
 ## 這是什麼
 
@@ -23,7 +23,7 @@ python3 examples/my_model_template.py   # 接上你自己的模型
 
 | 模型 | 觸覺 MSE ↓ | 黑暗 MSE ↓ | AUROC ↑ | ECE ↓ |
 |---|---|---|---|---|
-| mean_predictor | 0.0794 ± 0.0010 | 0.0797 | 0.509 | 0.005 |
+| mean_predictor | 0.0794 ± 0.0010 | 0.0797 | 0.505 | 0.005 |
 | ridge_concat | 0.0266 ± 0.0006 | 0.0435 | 0.761 | 0.030 |
 | ridge_concat_with_rel | 0.0185 ± 0.0001 | 0.0309 | 0.777 | 0.027 |
 | iwwa_average | 0.0300 ± 0.0009 | 0.0470 | 0.755 | 0.028 |

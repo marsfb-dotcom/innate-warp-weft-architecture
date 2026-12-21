@@ -2,15 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505467.svg)](https://doi.org/10.5281/zenodo.25505467)
 
-**Conceived and designed by Chen Yen Chih (Taiwan, ROC) (陳彥志), 2026-12-22 | Revision 1.3**
+**Conceived and designed by Chen Yen Chih (Taiwan, ROC) (陳彥志), 2026-12-22 | Revision 1.4**
 
 > **In one line**: a *testable* sensory-integration design whose key idea is that a system should know whether each piece of information was directly sensed or inferred, and how much to trust it. It is not a trained model and does not replace language or world models; it is a sensory layer that sits beside them.
 
-## Why "Warp–Weft"
+## What warp and weft mean
 
-- **Warp** = the longitudinal axis of time and innateness: innate priors, body schema, memory, and value anchors — the threads that run through a lifetime and do not change lightly.
-- **Weft** = the transverse interweaving of the senses: vision, hearing, smell, taste, touch, proprioception, vestibular, and interoception, inferring and compensating for one another at every moment.
-- **Warp–weft interweaving** = the longitudinal threads of innateness and memory crossed by the transverse threads of present multisensory experience, weaving experience itself. Language is the symbolic channel beside the loom: it names and coordinates, but does not replace the cloth.
+**Warp** is the longitudinal thread: innate priors, body schema, memory and value anchors carried across time. **Weft** is the transverse thread: sight, hearing, smell, taste, touch, proprioception, vestibular and interoceptive senses inferring and compensating for one another at each moment. Experience is woven where the weft crosses the warp. In engineering terms: warp = state carried across time, weft = the current sensory slice, weaving = state update, testable by ablation. Language is both the symbolic channel beside the loom and woven into the cloth — naming reshapes interpretation, so the symbolic and embodied channels ground each other bidirectionally.
 
 ## Evidence status (honest)
 
@@ -26,4 +24,4 @@ Specification overview and preregistered claims H1–H21 are public. A numpy enc
 
 Commercial licensing: marsfb@gmail.com
 
-Introduction video: `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4` (repository root, ~11 MB).
+Intro video: `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4` (approx. 11 MB). `SPEC.md` is the revision 1.2 full specification kept public as a historical record; see `SPEC_OVERVIEW.md` for the current overview and `ROADMAP.md` for next steps.
