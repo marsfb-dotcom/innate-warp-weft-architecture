@@ -43,3 +43,5 @@ Open (CC BY 4.0 / Apache-2.0, attribution to Chen Yen Chih (Taiwan, ROC) require
 Reserved (not published, commercial license): advanced implementation modules (trained sensory encoders, efficient coordinator implementation, real-data prototype), enterprise deployment and performance tools, official certification test suite and mark, consulting and custom integration.
 
 Definition and evolution of the core theory remain with its designer, Chen Yen Chih (Taiwan, ROC). Contact the author for commercial collaboration.
+
+> **Commercial use requires a paid license**: advanced implementations, trained weights, enterprise tools, and the certification mark of this architecture are commercially licensed; commercial use without the author's written license is not permitted. The public specification is for research and discussion; attribution to "Conceived and designed by Chen Yen Chih (Taiwan, ROC)" is required. Contact the author for commercial licensing.
