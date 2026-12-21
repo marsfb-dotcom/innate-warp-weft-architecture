@@ -217,10 +217,33 @@ def auroc(scores, labels):
     pos = labels == 1; npos, nneg = pos.sum(), (~pos).sum()
     return float((ranks[pos].sum() - npos*(npos+1)/2) / (npos*nneg))
 
+def platt_fit(scores, labels, iters=200):
+    """一維邏輯迴歸（Newton 法），把分數校準成機率。僅用校準集擬合。"""
+    mu, sd = scores.mean(), scores.std() + 1e-9
+    x = (scores - mu) / sd
+    a, b = 1.0, 0.0
+    for _ in range(iters):
+        p = 1/(1+np.exp(-(a*x+b)))
+        g = np.array([np.sum((p-labels)*x), np.sum(p-labels)])
+        w = p*(1-p) + 1e-9
+        H = np.array([[np.sum(w*x*x), np.sum(w*x)], [np.sum(w*x), np.sum(w)]]) + 1e-6*np.eye(2)
+        a, b = np.array([a, b]) - np.linalg.solve(H, g)
+    return lambda sc: 1/(1+np.exp(-(a*((sc-mu)/sd)+b)))
+
+def ece(prob, labels, bins=10):
+    """期望校準誤差（等寬 10 箱）。"""
+    edges = np.linspace(0, 1, bins+1); total = 0.0
+    for i in range(bins):
+        m = (prob >= edges[i]) & ((prob < edges[i+1]) if i < bins-1 else (prob <= edges[i+1]))
+        if m.any():
+            total += m.mean() * abs(prob[m].mean() - labels[m].mean())
+    return float(total)
+
 def run_experiment(seed):
     rng = np.random.default_rng(seed)
     tr, tr_rel, _ = generate(4000, rng)
     te, te_rel, te_contact = generate(2000, rng)
+    cal, cal_rel, cal_contact = generate(2000, rng)   # 校準集：與訓練、測試分離
     model = IWWAEncoder(seed=seed).fit(tr, tr_rel, epochs=250, seed=seed)
     out = {}
     # 遮觸覺預測：完整（信任閘門）vs 無協調器平均融合 vs 單模態（僅視覺）
@@ -231,8 +254,11 @@ def run_experiment(seed):
         mse = float(np.mean((pred - te["tactile"])**2))
         # 接觸事件分數：由預測觸覺的柔軟/潮濕/粗糙維度組合
         score = pred[:, 0] + pred[:, 4] - pred[:, 1]
+        cpred, *_ = model.predict_masked(cal, cal_rel, "tactile", mode, present)
+        calib = platt_fit(cpred[:, 0] + cpred[:, 4] - cpred[:, 1], cal_contact)
         out[name] = {"tactile_masked_mse": round(mse, 4),
-                     "contact_auroc": round(auroc(score, te_contact), 4)}
+                     "contact_auroc": round(auroc(score, te_contact), 4),
+                     "contact_ece": round(ece(calib(score), te_contact), 4)}
     # 遮任一模態的平均預測誤差（any-to-any）
     mses = {}
     for m in MODALITIES:
@@ -282,7 +308,20 @@ if __name__ == "__main__":
         results[f"summary_{key}"] = {
             "mse_mean": round(float(np.mean(mses)), 4), "mse_std": round(float(np.std(mses)), 4),
             "auroc_mean": round(float(np.mean(aucs)), 4), "auroc_std": round(float(np.std(aucs)), 4)}
+        eces = [r[key]["contact_ece"] for r in results["runs"]]
+        results[f"summary_{key}"]["ece_mean"] = round(float(np.mean(eces)), 4)
+    T975 = {4: 2.776}  # t 分佈 97.5% 分位，自由度 = 種子數-1
+    n = len(results["runs"])
+    def ci(diffs):
+        d = np.array(diffs); h = T975[n-1] * d.std(ddof=1) / np.sqrt(n)
+        return {"mean": round(float(d.mean()), 4), "ci95": [round(float(d.mean()-h), 4), round(float(d.mean()+h), 4)]}
+    results["H3_paired_auroc_full_minus_vision_only"] = ci(
+        [r["full_trust_gate"]["contact_auroc"] - r["vision_only"]["contact_auroc"] for r in results["runs"]])
+    results["H5_paired_mse_average_minus_full"] = ci(
+        [r["no_coordinator_average"]["tactile_masked_mse"] - r["full_trust_gate"]["tactile_masked_mse"] for r in results["runs"]])
     print(json.dumps(results["summary_full_trust_gate"], ensure_ascii=False))
+    print("H3 paired AUROC diff:", results["H3_paired_auroc_full_minus_vision_only"])
+    print("H5 paired MSE diff:", results["H5_paired_mse_average_minus_full"])
     print("rule_tests:", results["rule_tests"])
     with open("results.json", "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)

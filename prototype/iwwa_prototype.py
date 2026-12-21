@@ -2,7 +2,9 @@
 # 構想與設計：陳彥志｜原型實作：小M（協助）｜2026-12-22
 # 示範：接杯子（反射快路徑 vs 語言規劃 vs 端到端對照）、外圍預警（影子先行）、
 # 跨感官互推（看布推質感）、來源標示、感官補償權重、環境先兆整合。
-# 誠實邊界：這是機制示範模擬，不是訓練好的模型；數字只證明機制可運作與可量測。
+# 誠實邊界：這是機制示範模擬，不是訓練好的模型。
+# 【重要】各條件的反應延遲與估計噪聲是「假設的常數」（見 catch_trial），不是學出來的。
+# 成功率差距由這些常數決定，因此不構成對架構的證明；請看 sensitivity() 的敏感度分析。
 import random, math
 from dataclasses import dataclass, field
 
@@ -34,7 +36,7 @@ def derive(slot, new_source, note):
                 slot.confidence*0.95, s, slot.provenance+[note])
 
 # ---------- 接杯子模擬 ----------
-def catch_trial(rng, mode):
+def catch_trial(rng, mode, sigma=None):
     """杯子自高度 h、水平位置 x 落下；手須在落地前移到 x 附近。"""
     body = BodySchema()
     h = rng.uniform(0.6, 1.4); x = rng.uniform(-0.7, 0.7)
@@ -51,6 +53,8 @@ def catch_trial(rng, mode):
     elif mode == "no_prior":      # 無先天先驗：不知重力，落點/時機估計差
         t_react = 0.10
         x_est = x + rng.gauss(0, 0.12)
+    if sigma is not None:          # 敏感度分析：覆寫估計噪聲
+        x_est = x + rng.gauss(0, sigma)
     t_move = abs(x_est - body.hand_x)/body.hand_speed
     caught = (t_react + t_move <= t_fall) and abs(x_est-x) <= 0.09
     return caught
@@ -64,6 +68,19 @@ def run_catch(n=2000, seeds=5):
             rates.append(sum(catch_trial(rng,mode) for _ in range(n))/n)
         out[mode]=(sum(rates)/len(rates), min(rates), max(rates))
     return out
+
+def sensitivity(n=2000, seeds=5):
+    """把「端到端對照」的估計噪聲從 0.03 掃到 0.16（延遲固定 0.06 秒，與完整架構相同）。
+    結論：噪聲相同時兩者無差別；所謂優勢完全來自「假設先驗讓估計更準」這個設定。
+    這個設定是否成立，必須用真實／學習實驗檢驗（H2），不能由本模擬證明。"""
+    rows = []
+    for sg in [0.03, 0.05, 0.07, 0.09, 0.12, 0.16]:
+        rates = []
+        for s in range(seeds):
+            rng = random.Random(2000+s)
+            rates.append(sum(catch_trial(rng, "end2end", sigma=sg) for _ in range(n))/n)
+        rows.append((sg, sum(rates)/len(rates)))
+    return rows
 
 # ---------- 跨感官互推：看布推質感＋痕跡敘事 ----------
 def cloth_inference(wrinkle, sheen, fray):
@@ -86,9 +103,13 @@ def rain_probability(pressure_drop, humidity, petrichor, knee_pain, cloud_dark):
     return round(1/(1+math.exp(-z)),3)
 
 if __name__ == "__main__":
-    print("== 接杯子（每條件 2000 次 x 5 種子）==")
+    print("== 接杯子（機制示意；延遲與噪聲為假設常數，非學習結果）==")
     for k,(m,lo,hi) in run_catch().items():
         print(f"{k:10s} 成功率 {m:.1%}（種子範圍 {lo:.1%}-{hi:.1%}）")
+    print("\n== 敏感度：端到端對照的估計噪聲 sigma（延遲同為 0.06 秒）==")
+    for sg, r in sensitivity():
+        print(f"sigma={sg:.2f}  成功率 {r:.1%}")
+    print("（sigma 與完整架構相同時成功率相同；差距來自假設，不是證據。）")
     print("\n== 看布推質感（痕跡敘事）==")
     print(cloth_inference(0.8,0.3,0.7))
     print("\n== 來源標示 H4：推論不得升級為親身 ==")
