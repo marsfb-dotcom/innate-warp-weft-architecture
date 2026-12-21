@@ -6,6 +6,12 @@
 
 > **In one line**: a *testable* sensory-integration design whose key idea is that a system should know whether each piece of information was directly sensed or inferred, and how much to trust it. It is not a trained model and does not replace language or world models; it is a sensory layer that sits beside them.
 
+## Why "Warp–Weft"
+
+- **Warp** = the longitudinal axis of time and innateness: innate priors, body schema, memory, and value anchors — the threads that run through a lifetime and do not change lightly.
+- **Weft** = the transverse interweaving of the senses: vision, hearing, smell, taste, touch, proprioception, vestibular, and interoception, inferring and compensating for one another at every moment.
+- **Warp–weft interweaving** = the longitudinal threads of innateness and memory crossed by the transverse threads of present multisensory experience, weaving experience itself. Language is the symbolic channel beside the loom: it names and coordinates, but does not replace the cloth.
+
 ## Evidence status (honest)
 
 Specification overview and preregistered claims H1–H21 are public. A numpy encoder prototype and a small reproducible benchmark (`benchmark/`) have run on **simulated** data only (masked-tactile prediction, coordinator ablation, ECE, 95% CIs). A simple ridge regression given the same reliability signals matches or beats the IWWA coordinator, so the gain is attributed to using reliability information, not the architecture. The cup-catching script is a mechanism illustration with assumed constants and is **not evidence**. Real-sensor experiments and comparisons with other multimodal models are **not done**. No claim of novelty is made for the component ideas.
@@ -19,3 +25,5 @@ Specification overview and preregistered claims H1–H21 are public. A numpy enc
 - Versions released before revision 1.3 remain under the licenses they were released with (CC BY 4.0 / Apache-2.0).
 
 Commercial licensing: marsfb@gmail.com
+
+Introduction video: `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4` (repository root, ~11 MB).
