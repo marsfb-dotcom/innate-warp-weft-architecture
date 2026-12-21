@@ -1,0 +1,575 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "summary": {
+    "known_faults": {
+      "fixed": {
+        "rel_mae": {
+          "mean": 0.3128,
+          "std": 0.0011
+        },
+        "fault_auroc": {
+          "mean": 0.4903,
+          "std": 0.0032
+        },
+        "tactile_mse": {
+          "mean": 0.035,
+          "std": 0.0006
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0428,
+          "std": 0.0009
+        }
+      },
+      "traditional": {
+        "rel_mae": {
+          "mean": 0.214,
+          "std": 0.0017
+        },
+        "fault_auroc": {
+          "mean": 0.8321,
+          "std": 0.0052
+        },
+        "tactile_mse": {
+          "mean": 0.0279,
+          "std": 0.0003
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0329,
+          "std": 0.0004
+        }
+      },
+      "self": {
+        "rel_mae": {
+          "mean": 0.1191,
+          "std": 0.0018
+        },
+        "fault_auroc": {
+          "mean": 0.9688,
+          "std": 0.001
+        },
+        "tactile_mse": {
+          "mean": 0.0253,
+          "std": 0.0003
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0296,
+          "std": 0.0004
+        }
+      },
+      "consistency": {
+        "rel_mae": {
+          "mean": 0.1652,
+          "std": 0.0023
+        },
+        "fault_auroc": {
+          "mean": 0.8968,
+          "std": 0.004
+        },
+        "tactile_mse": {
+          "mean": 0.0267,
+          "std": 0.0003
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0314,
+          "std": 0.0004
+        }
+      },
+      "oracle": {
+        "rel_mae": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "fault_auroc": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "tactile_mse": {
+          "mean": 0.0226,
+          "std": 0.0002
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0259,
+          "std": 0.0003
+        }
+      }
+    },
+    "unknown_faults": {
+      "fixed": {
+        "rel_mae": {
+          "mean": 0.2225,
+          "std": 0.0015
+        },
+        "fault_auroc": {
+          "mean": 0.4727,
+          "std": 0.0082
+        },
+        "tactile_mse": {
+          "mean": 0.0288,
+          "std": 0.0013
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0446,
+          "std": 0.0025
+        }
+      },
+      "traditional": {
+        "rel_mae": {
+          "mean": 0.3021,
+          "std": 0.0046
+        },
+        "fault_auroc": {
+          "mean": 0.302,
+          "std": 0.0102
+        },
+        "tactile_mse": {
+          "mean": 0.0329,
+          "std": 0.0021
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.053,
+          "std": 0.004
+        }
+      },
+      "self": {
+        "rel_mae": {
+          "mean": 0.2204,
+          "std": 0.0043
+        },
+        "fault_auroc": {
+          "mean": 0.4752,
+          "std": 0.0163
+        },
+        "tactile_mse": {
+          "mean": 0.032,
+          "std": 0.0023
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.051,
+          "std": 0.004
+        }
+      },
+      "consistency": {
+        "rel_mae": {
+          "mean": 0.1492,
+          "std": 0.0019
+        },
+        "fault_auroc": {
+          "mean": 0.8212,
+          "std": 0.0027
+        },
+        "tactile_mse": {
+          "mean": 0.0286,
+          "std": 0.0011
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0441,
+          "std": 0.002
+        }
+      },
+      "oracle": {
+        "rel_mae": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "fault_auroc": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "tactile_mse": {
+          "mean": 0.0248,
+          "std": 0.0008
+        },
+        "tactile_mse_faulty": {
+          "mean": 0.0366,
+          "std": 0.0017
+        }
+      },
+      "self_mae_by_fault": {
+        "vision_occlusion": 0.3339,
+        "vision_gain": 0.497,
+        "vision_clip": 0.1773,
+        "audio_occlusion": 0.2669,
+        "audio_gain": 0.4277,
+        "audio_clip": 0.1386
+      }
+    }
+  },
+  "runs": [
+    {
+      "known_faults": {
+        "fixed": {
+          "rel_mae": 0.3137,
+          "fault_auroc": 0.489,
+          "tactile_mse": 0.0356,
+          "tactile_mse_faulty": 0.0433
+        },
+        "traditional": {
+          "rel_mae": 0.2137,
+          "fault_auroc": 0.829,
+          "tactile_mse": 0.028,
+          "tactile_mse_faulty": 0.0327
+        },
+        "self": {
+          "rel_mae": 0.1226,
+          "fault_auroc": 0.9673,
+          "tactile_mse": 0.0255,
+          "tactile_mse_faulty": 0.0297
+        },
+        "consistency": {
+          "rel_mae": 0.1689,
+          "fault_auroc": 0.8913,
+          "tactile_mse": 0.0269,
+          "tactile_mse_faulty": 0.0315
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0227,
+          "tactile_mse_faulty": 0.026
+        }
+      },
+      "unknown_faults": {
+        "fixed": {
+          "rel_mae": 0.2236,
+          "fault_auroc": 0.471,
+          "tactile_mse": 0.0296,
+          "tactile_mse_faulty": 0.0462
+        },
+        "traditional": {
+          "rel_mae": 0.3067,
+          "fault_auroc": 0.3015,
+          "tactile_mse": 0.0337,
+          "tactile_mse_faulty": 0.0548
+        },
+        "self": {
+          "rel_mae": 0.223,
+          "fault_auroc": 0.4717,
+          "tactile_mse": 0.0324,
+          "tactile_mse_faulty": 0.0519
+        },
+        "consistency": {
+          "rel_mae": 0.1502,
+          "fault_auroc": 0.8257,
+          "tactile_mse": 0.0294,
+          "tactile_mse_faulty": 0.0458
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0258,
+          "tactile_mse_faulty": 0.0388
+        },
+        "self_mae_by_fault": {
+          "vision_occlusion": 0.3279,
+          "vision_gain": 0.4966,
+          "vision_clip": 0.1782,
+          "audio_occlusion": 0.2766,
+          "audio_gain": 0.4241,
+          "audio_clip": 0.1342
+        }
+      }
+    },
+    {
+      "known_faults": {
+        "fixed": {
+          "rel_mae": 0.3129,
+          "fault_auroc": 0.4926,
+          "tactile_mse": 0.0357,
+          "tactile_mse_faulty": 0.0441
+        },
+        "traditional": {
+          "rel_mae": 0.2151,
+          "fault_auroc": 0.828,
+          "tactile_mse": 0.0282,
+          "tactile_mse_faulty": 0.0335
+        },
+        "self": {
+          "rel_mae": 0.1182,
+          "fault_auroc": 0.9691,
+          "tactile_mse": 0.0255,
+          "tactile_mse_faulty": 0.03
+        },
+        "consistency": {
+          "rel_mae": 0.1639,
+          "fault_auroc": 0.8981,
+          "tactile_mse": 0.0268,
+          "tactile_mse_faulty": 0.0318
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0225,
+          "tactile_mse_faulty": 0.0259
+        }
+      },
+      "unknown_faults": {
+        "fixed": {
+          "rel_mae": 0.2205,
+          "fault_auroc": 0.4725,
+          "tactile_mse": 0.0282,
+          "tactile_mse_faulty": 0.042
+        },
+        "traditional": {
+          "rel_mae": 0.3012,
+          "fault_auroc": 0.3005,
+          "tactile_mse": 0.0328,
+          "tactile_mse_faulty": 0.0506
+        },
+        "self": {
+          "rel_mae": 0.2205,
+          "fault_auroc": 0.4767,
+          "tactile_mse": 0.0318,
+          "tactile_mse_faulty": 0.0491
+        },
+        "consistency": {
+          "rel_mae": 0.15,
+          "fault_auroc": 0.8181,
+          "tactile_mse": 0.0281,
+          "tactile_mse_faulty": 0.0415
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.024,
+          "tactile_mse_faulty": 0.0338
+        },
+        "self_mae_by_fault": {
+          "vision_occlusion": 0.3296,
+          "vision_gain": 0.4926,
+          "vision_clip": 0.1736,
+          "audio_occlusion": 0.2518,
+          "audio_gain": 0.4328,
+          "audio_clip": 0.1473
+        }
+      }
+    },
+    {
+      "known_faults": {
+        "fixed": {
+          "rel_mae": 0.3124,
+          "fault_auroc": 0.4859,
+          "tactile_mse": 0.0346,
+          "tactile_mse_faulty": 0.0419
+        },
+        "traditional": {
+          "rel_mae": 0.2111,
+          "fault_auroc": 0.8385,
+          "tactile_mse": 0.0279,
+          "tactile_mse_faulty": 0.0326
+        },
+        "self": {
+          "rel_mae": 0.1187,
+          "fault_auroc": 0.9691,
+          "tactile_mse": 0.0253,
+          "tactile_mse_faulty": 0.0292
+        },
+        "consistency": {
+          "rel_mae": 0.1667,
+          "fault_auroc": 0.893,
+          "tactile_mse": 0.0266,
+          "tactile_mse_faulty": 0.031
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0225,
+          "tactile_mse_faulty": 0.0256
+        }
+      },
+      "unknown_faults": {
+        "fixed": {
+          "rel_mae": 0.2212,
+          "fault_auroc": 0.4678,
+          "tactile_mse": 0.0279,
+          "tactile_mse_faulty": 0.0432
+        },
+        "traditional": {
+          "rel_mae": 0.2977,
+          "fault_auroc": 0.3195,
+          "tactile_mse": 0.0313,
+          "tactile_mse_faulty": 0.0505
+        },
+        "self": {
+          "rel_mae": 0.2194,
+          "fault_auroc": 0.4743,
+          "tactile_mse": 0.0306,
+          "tactile_mse_faulty": 0.0484
+        },
+        "consistency": {
+          "rel_mae": 0.1475,
+          "fault_auroc": 0.8212,
+          "tactile_mse": 0.0281,
+          "tactile_mse_faulty": 0.0433
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0244,
+          "tactile_mse_faulty": 0.0361
+        },
+        "self_mae_by_fault": {
+          "vision_occlusion": 0.3367,
+          "vision_gain": 0.4948,
+          "vision_clip": 0.1749,
+          "audio_occlusion": 0.2727,
+          "audio_gain": 0.426,
+          "audio_clip": 0.135
+        }
+      }
+    },
+    {
+      "known_faults": {
+        "fixed": {
+          "rel_mae": 0.3141,
+          "fault_auroc": 0.4951,
+          "tactile_mse": 0.034,
+          "tactile_mse_faulty": 0.0417
+        },
+        "traditional": {
+          "rel_mae": 0.2136,
+          "fault_auroc": 0.8383,
+          "tactile_mse": 0.0274,
+          "tactile_mse_faulty": 0.0323
+        },
+        "self": {
+          "rel_mae": 0.1175,
+          "fault_auroc": 0.9681,
+          "tactile_mse": 0.0248,
+          "tactile_mse_faulty": 0.0291
+        },
+        "consistency": {
+          "rel_mae": 0.1625,
+          "fault_auroc": 0.9019,
+          "tactile_mse": 0.0261,
+          "tactile_mse_faulty": 0.0309
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0223,
+          "tactile_mse_faulty": 0.0256
+        }
+      },
+      "unknown_faults": {
+        "fixed": {
+          "rel_mae": 0.2244,
+          "fault_auroc": 0.4642,
+          "tactile_mse": 0.031,
+          "tactile_mse_faulty": 0.0487
+        },
+        "traditional": {
+          "rel_mae": 0.3081,
+          "fault_auroc": 0.2875,
+          "tactile_mse": 0.0363,
+          "tactile_mse_faulty": 0.06
+        },
+        "self": {
+          "rel_mae": 0.2261,
+          "fault_auroc": 0.451,
+          "tactile_mse": 0.036,
+          "tactile_mse_faulty": 0.0584
+        },
+        "consistency": {
+          "rel_mae": 0.1519,
+          "fault_auroc": 0.8223,
+          "tactile_mse": 0.0303,
+          "tactile_mse_faulty": 0.0469
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0257,
+          "tactile_mse_faulty": 0.0381
+        },
+        "self_mae_by_fault": {
+          "vision_occlusion": 0.3512,
+          "vision_gain": 0.5065,
+          "vision_clip": 0.1872,
+          "audio_occlusion": 0.2713,
+          "audio_gain": 0.4266,
+          "audio_clip": 0.147
+        }
+      }
+    },
+    {
+      "known_faults": {
+        "fixed": {
+          "rel_mae": 0.3111,
+          "fault_auroc": 0.4889,
+          "tactile_mse": 0.0349,
+          "tactile_mse_faulty": 0.043
+        },
+        "traditional": {
+          "rel_mae": 0.2163,
+          "fault_auroc": 0.8268,
+          "tactile_mse": 0.0281,
+          "tactile_mse_faulty": 0.0333
+        },
+        "self": {
+          "rel_mae": 0.1183,
+          "fault_auroc": 0.9704,
+          "tactile_mse": 0.0256,
+          "tactile_mse_faulty": 0.0301
+        },
+        "consistency": {
+          "rel_mae": 0.1641,
+          "fault_auroc": 0.8996,
+          "tactile_mse": 0.0269,
+          "tactile_mse_faulty": 0.0318
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.0229,
+          "tactile_mse_faulty": 0.0265
+        }
+      },
+      "unknown_faults": {
+        "fixed": {
+          "rel_mae": 0.2227,
+          "fault_auroc": 0.488,
+          "tactile_mse": 0.0274,
+          "tactile_mse_faulty": 0.043
+        },
+        "traditional": {
+          "rel_mae": 0.2968,
+          "fault_auroc": 0.3011,
+          "tactile_mse": 0.0303,
+          "tactile_mse_faulty": 0.0492
+        },
+        "self": {
+          "rel_mae": 0.2132,
+          "fault_auroc": 0.5021,
+          "tactile_mse": 0.0293,
+          "tactile_mse_faulty": 0.0472
+        },
+        "consistency": {
+          "rel_mae": 0.1466,
+          "fault_auroc": 0.8187,
+          "tactile_mse": 0.0273,
+          "tactile_mse_faulty": 0.043
+        },
+        "oracle": {
+          "rel_mae": 0.0,
+          "fault_auroc": 1.0,
+          "tactile_mse": 0.024,
+          "tactile_mse_faulty": 0.0364
+        },
+        "self_mae_by_fault": {
+          "vision_occlusion": 0.3241,
+          "vision_gain": 0.4946,
+          "vision_clip": 0.1727,
+          "audio_occlusion": 0.2623,
+          "audio_gain": 0.4292,
+          "audio_clip": 0.1297
+        }
+      }
+    }
+  ]
+}

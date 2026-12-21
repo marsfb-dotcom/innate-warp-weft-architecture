@@ -1,6 +1,6 @@
 # 程式碼授權
 
-本資料夾內程式碼（`prototype/`）依 **PolyForm Noncommercial License 1.0.0** 授權。非商業用途可自由使用、修改與散布；商業用途須另行取得授權。
+本倉庫程式碼（`prototype/`、`benchmark/`）依 **PolyForm Noncommercial License 1.0.0** 授權。非商業用途可自由使用、修改與散布；商業用途須另行取得授權。
 
 Required Notice: Copyright (c) 2026 Chen Yen Chih (Taiwan, ROC) (陳彥志). 構想與設計：陳彥志.
 
