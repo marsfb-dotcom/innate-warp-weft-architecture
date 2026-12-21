@@ -45,7 +45,7 @@
 
 ## 文件
 
-`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`ROADMAP.md`、`SPEC.md`（修訂 1.2 完整規格，公開歷史版本存證）、架構介紹影片 `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4`（約 11 MB）、`README.en.md`
+`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現；含 `dynamic_scene/` 動態場景與 FiLM 特徵層閘門實驗）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`ROADMAP.md`、`PLAN_1.5.md`、`SPEC.md`（修訂 1.2 完整規格，公開歷史版本存證）、架構介紹影片 `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4`（約 11 MB）、`README.en.md`
 
 ## 引用
 
