@@ -6,7 +6,7 @@
 
 - 資料集：RAVDESS（Ryerson Audio-Visual Database of Emotional Speech and Song），Livingstone & Russo 2018，PLoS ONE 13(5): e0196391。
 - 來源：Zenodo，DOI 10.5281/zenodo.1188976（https://zenodo.org/records/1188976）。
-- 授權：CC BY-NC-SA 4.0（姓名標示－非商業－相同方式分享）。本實驗為非商業研究驗證，原始資料不進倉庫、不再散布。
+- 授權：CC BY-NC-SA 4.0（姓名標示－非商業－相同方式分享）。本實驗為非商業研究驗證，原始資料不進倉庫、不再散布。**商用禁令**：保留版的商用權重不得用 RAVDESS 訓練（非商業＋相同方式分享條款會限制商業化）；商用版須改用允許商用的資料集或自採資料，商用前請找律師確認。
 - 下載方式：Zenodo 影片包以演員分包（每包約 500–570MB，含 AV＋video-only 共 120 支）。為控制大小，本程式用 HTTP Range 只抽取 zip 內需要的 96 支 full-AV mp4（演員 01–12 × 8 種情緒 × 1 支：strong intensity、statement 01、repetition 01；neutral 無 strong，用 normal），子集解壓後共 464MB（下載為 zip 內壓縮量，略小；<500MB），存本機快取（預設 /tmp/ravdess_iwwa_cache，可用 RAVDESS_CACHE 改路徑）。重跑 `python3 real_data_experiment.py` 會自動補下載缺檔。
 - 未更換資料集：首選 RAVDESS 下載成功，無受阻。
 

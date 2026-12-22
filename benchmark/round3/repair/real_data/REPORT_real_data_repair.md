@@ -12,7 +12,7 @@
 2. **擴大測試子集**：演員由 12 位擴至全集 24 位，每演員仍 8 情緒×1 支（strong、statement 01、repetition 01，條件與原版相同）；train 演員 01–12（96 支，6 男 6 女）、test 演員 13–24（96 支，6 男 6 女），切分仍依演員防洩漏，test 由 32 支增至 96 支（3 倍）以收窄 CI。注意 test 演員與原版不同，與原版數字僅供對照、非同樣本比較。
 
 - 下載量：HTTP Range 只抽 192 支 full-AV mp4，壓縮量約 918MB、解壓後 930MB（原版 96 支約 464MB），存本機快取（預設 ~/.cache/ravdess_iwwa_repair，可用 RAVDESS_CACHE 改路徑），原始資料不進倉庫。
-- 資料集與授權同原版：RAVDESS（Livingstone & Russo 2018，PLoS ONE 13(5): e0196391），Zenodo DOI 10.5281/zenodo.1188976，CC BY-NC-SA 4.0，非商業研究驗證。
+- 資料集與授權同原版：RAVDESS（Livingstone & Russo 2018，PLoS ONE 13(5): e0196391），Zenodo DOI 10.5281/zenodo.1188976，CC BY-NC-SA 4.0，非商業研究驗證。保留版商用權重不得用 RAVDESS 訓練，商用版須用允許商用資料或自採資料。
 - 任務同原版：高喚起（happy／angry／fearful／surprised）vs 低喚起（neutral／calm／sad／disgust）二分類，兩類各半，影音同步。
 - 退化同原版：音訊低通白噪聲 SNR 20→−10dB 隨 s 連續變化；影像變暗 ×(1−0.8s)＋中央黑塊遮擋（寬高 0.7s 比例，比例不變、像素隨解析度放大）。test 每條件 s∼U[0.2,1]；train 增廣乾淨＋8 份隨機退化（s∼U[0.1,1]）。未改退化條件，故無新舊條件並列問題。
 - 可靠度自估同原版：退化後可觀測統計 ridge 映射、train 校準、test 不給先知。

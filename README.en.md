@@ -4,6 +4,8 @@
 
 **Conceived and designed by Chen Yen Chih (Taiwan, ROC) (陳彥志), 2026-12-22 | Revision 1.4**
 
+> Version status: documents at formal revision 1.4; 1.5 is in development and unreleased (latest Release is v1.3.0); `SPEC.md` is the revision 1.2 full specification kept as a historical record. Preregistered claims H1–H21 are **not yet locked**; all results are exploratory.
+
 > **In one line**: a *testable* sensory-integration design whose key idea is that a system should know whether each piece of information was directly sensed or inferred, and how much to trust it. It is not a trained model and does not replace language or world models; it is a sensory layer that sits beside them.
 
 ## What warp and weft mean
@@ -12,7 +14,7 @@
 
 ## Evidence status (honest)
 
-Specification overview and preregistered claims H1–H21 are public. A numpy encoder prototype and a small reproducible benchmark (`benchmark/`) have run on **simulated** data only (masked-tactile prediction, coordinator ablation, ECE, 95% CIs). A simple ridge regression given the same reliability signals matches or beats the IWWA coordinator, so the gain is attributed to using reliability information, not the architecture. The cup-catching script is a mechanism illustration with assumed constants and is **not evidence**. Real-sensor experiments and comparisons with other multimodal models are **not done**. No claim of novelty is made for the component ideas.
+Specification overview and preregistered claims H1–H21 are public. A numpy encoder prototype and a small reproducible benchmark (`benchmark/`) have run on **simulated** data only (masked-tactile prediction, coordinator ablation, ECE, 95% CIs). A simple ridge regression given the same reliability signals matches or beats the IWWA coordinator, so the gain is attributed to using reliability information, not the architecture. The cup-catching script is a mechanism illustration with assumed constants and is **not evidence**. A real-data experiment has been run on the public RAVDESS audio-visual dataset (see `benchmark/round3/real_data/` and the repair round in `benchmark/round3/repair/real_data/`): with stronger visual features, FiLM fusion reached AUROC 0.917 and no longer loses to audio-only (+0.019), but the 95% CI includes 0, so **no fusion advantage is claimed**. Comparisons with other multimodal models are **not done** (only ridge/MLP baselines so far). RAVDESS is CC BY-NC-SA 4.0: used here for non-commercial research only, raw data not redistributed; reserved commercial weights must **not** be trained on it — commercial versions require commercially-licensed or self-collected data. No claim of novelty is made for the component ideas.
 
 ## License (source-available, not open source)
 
