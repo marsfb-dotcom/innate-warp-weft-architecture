@@ -4,6 +4,8 @@
 
 **構想與設計：陳彥志（Chen Yen Chih (Taiwan, ROC)），2026-12-22｜修訂 1.4**
 
+> 版本狀態：文件正式版本 1.4；1.5 開發中、未發布（最新 Release 為 v1.3.0，1.4 與 1.5 皆未發 Release）；`SPEC.md` 為修訂 1.2 完整規格的公開歷史存證，現行概要見 `SPEC_OVERVIEW.md`。預註冊主張 H1–H21 **尚未鎖定**（無 `prereg-v1.4` tag、無獨立 Zenodo 版本 DOI；現有 DOI 為修訂 1.0 存檔），所有實驗結果皆為探索性，不得宣稱預註冊實驗。第三輪審查見 `benchmark/round3/REPORT_round3.md`。
+
 > **一句話**：一套「可被檢驗」的感官整合設計，重點是讓系統知道每筆資訊是親眼所見還是推測而來，以及該信多少。它不是已訓練的模型，也不取代語言模型或世界模型，而是接在它們旁邊的感官層。
 
 ## 經緯是什麼
@@ -45,7 +47,7 @@
 
 ## 文件
 
-`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現；含 `dynamic_scene/` 動態場景與 FiLM 特徵層閘門實驗）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`ROADMAP.md`、`PLAN_1.5.md`、`SPEC.md`（修訂 1.2 完整規格，公開歷史版本存證）、架構介紹影片 `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4`（約 11 MB）、`README.en.md`
+`SPEC_OVERVIEW.md`、`PREREGISTRATION.md`、`訓練結果報告.md`、`prototype/`（接杯子示意）、`benchmark/`（編碼器與小基準，可重現；含 `dynamic_scene/` 動態場景與 FiLM 特徵層閘門實驗、`round3/` 第三輪升級實驗與審查報告）、`preprint/`、`LICENSE.md`、`LICENSE-CODE.md`、`NOTICE`、`CONTRIBUTING.md`、`CITATION.cff`、`CHANGELOG.md`、`ROADMAP.md`、`PLAN_1.5.md`、`SPEC.md`（修訂 1.2 完整規格，公開歷史版本存證）、架構介紹影片 `5e2b4e8075bd8510c4fe4e3cd8c529d36ddc15a97b60122d5ee3e58c24f4218a.mp4`（約 11 MB）、`README.en.md`
 
 ## 引用
 

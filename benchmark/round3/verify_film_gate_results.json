@@ -1,0 +1,578 @@
+{
+  "checks": [
+    {
+      "check": "summary 重算與檔案一致（容差 5e-5）",
+      "max_abs_err": 4.978895835727748e-05,
+      "pass": true
+    },
+    {
+      "check": "配對差重算與檔案一致（容差 5e-5）",
+      "max_abs_err": 0.0,
+      "pass": true
+    },
+    {
+      "check": "調參/測試種子無重疊",
+      "tune_seeds": [
+        0,
+        1,
+        2
+      ],
+      "test_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "pass": true
+    },
+    {
+      "check": "調參候選數與選中組重算一致",
+      "n_configs": 4,
+      "chosen": "D_H12_c16_h40_e60",
+      "recomputed_best": "D_H12_c16_h40_e60",
+      "pass": true
+    },
+    {
+      "check": "特徵層/輸出層/MLP/嶺迴歸/消融同 runs 配對",
+      "methods": [
+        "ridge_rel",
+        "joint_mlp",
+        "learned_gate_perdim",
+        "iwwa_encoder_trust_gate",
+        "film_gate",
+        "film_no_context",
+        "film_rel_only"
+      ],
+      "pass": true
+    }
+  ],
+  "recomputed_summary": {
+    "ridge_rel": {
+      "auroc": {
+        "mean": 0.7767,
+        "std": 0.0133
+      },
+      "auroc_burst": {
+        "mean": 0.7636,
+        "std": 0.0172
+      },
+      "mse": {
+        "mean": 0.0254,
+        "std": 0.0005
+      },
+      "mse_burst": {
+        "mean": 0.0305,
+        "std": 0.001
+      },
+      "mse_calm": {
+        "mean": 0.0211,
+        "std": 0.0006
+      },
+      "ece": {
+        "mean": 0.0171,
+        "std": 0.0057
+      }
+    },
+    "joint_mlp": {
+      "auroc": {
+        "mean": 0.7787,
+        "std": 0.014
+      },
+      "auroc_burst": {
+        "mean": 0.7671,
+        "std": 0.0173
+      },
+      "mse": {
+        "mean": 0.0232,
+        "std": 0.0005
+      },
+      "mse_burst": {
+        "mean": 0.0276,
+        "std": 0.0011
+      },
+      "mse_calm": {
+        "mean": 0.0196,
+        "std": 0.0004
+      },
+      "ece": {
+        "mean": 0.0163,
+        "std": 0.0062
+      }
+    },
+    "learned_gate_perdim": {
+      "auroc": {
+        "mean": 0.7718,
+        "std": 0.0126
+      },
+      "auroc_burst": {
+        "mean": 0.7634,
+        "std": 0.0166
+      },
+      "mse": {
+        "mean": 0.0338,
+        "std": 0.0014
+      },
+      "mse_burst": {
+        "mean": 0.0362,
+        "std": 0.0013
+      },
+      "mse_calm": {
+        "mean": 0.0318,
+        "std": 0.0018
+      },
+      "ece": {
+        "mean": 0.0238,
+        "std": 0.0097
+      }
+    },
+    "iwwa_encoder_trust_gate": {
+      "auroc": {
+        "mean": 0.7702,
+        "std": 0.012
+      },
+      "auroc_burst": {
+        "mean": 0.7553,
+        "std": 0.015
+      },
+      "mse": {
+        "mean": 0.0294,
+        "std": 0.001
+      },
+      "mse_burst": {
+        "mean": 0.0342,
+        "std": 0.0012
+      },
+      "mse_calm": {
+        "mean": 0.0253,
+        "std": 0.0014
+      },
+      "ece": {
+        "mean": 0.0193,
+        "std": 0.0062
+      }
+    },
+    "film_gate": {
+      "auroc": {
+        "mean": 0.7807,
+        "std": 0.0136
+      },
+      "auroc_burst": {
+        "mean": 0.771,
+        "std": 0.0161
+      },
+      "mse": {
+        "mean": 0.0218,
+        "std": 0.0006
+      },
+      "mse_burst": {
+        "mean": 0.0254,
+        "std": 0.0008
+      },
+      "mse_calm": {
+        "mean": 0.0188,
+        "std": 0.0007
+      },
+      "ece": {
+        "mean": 0.0151,
+        "std": 0.0052
+      }
+    },
+    "film_no_context": {
+      "auroc": {
+        "mean": 0.7758,
+        "std": 0.0141
+      },
+      "auroc_burst": {
+        "mean": 0.7612,
+        "std": 0.0177
+      },
+      "mse": {
+        "mean": 0.024,
+        "std": 0.0006
+      },
+      "mse_burst": {
+        "mean": 0.0295,
+        "std": 0.001
+      },
+      "mse_calm": {
+        "mean": 0.0195,
+        "std": 0.0006
+      },
+      "ece": {
+        "mean": 0.0162,
+        "std": 0.0054
+      }
+    },
+    "film_rel_only": {
+      "auroc": {
+        "mean": 0.7806,
+        "std": 0.0134
+      },
+      "auroc_burst": {
+        "mean": 0.771,
+        "std": 0.0157
+      },
+      "mse": {
+        "mean": 0.0219,
+        "std": 0.0006
+      },
+      "mse_burst": {
+        "mean": 0.0255,
+        "std": 0.0008
+      },
+      "mse_calm": {
+        "mean": 0.0189,
+        "std": 0.0006
+      },
+      "ece": {
+        "mean": 0.0161,
+        "std": 0.0043
+      }
+    }
+  },
+  "film_gate_paired_diffs": {
+    "film_gate_minus_ridge_rel": {
+      "auroc": {
+        "mean": 0.0039,
+        "ci95": [
+          0.0028,
+          0.005
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "auroc_burst": {
+        "mean": 0.0074,
+        "ci95": [
+          0.0051,
+          0.0098
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "mse": {
+        "mean": -0.0036,
+        "ci95": [
+          -0.0038,
+          -0.0033
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_burst": {
+        "mean": -0.0051,
+        "ci95": [
+          -0.0056,
+          -0.0046
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_calm": {
+        "mean": -0.0023,
+        "ci95": [
+          -0.0024,
+          -0.0021
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "ece": {
+        "mean": -0.002,
+        "ci95": [
+          -0.0036,
+          -0.0003
+        ],
+        "wins": 2,
+        "n": 10
+      }
+    },
+    "film_gate_minus_joint_mlp": {
+      "auroc": {
+        "mean": 0.002,
+        "ci95": [
+          0.001,
+          0.003
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "auroc_burst": {
+        "mean": 0.0039,
+        "ci95": [
+          0.0022,
+          0.0056
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "mse": {
+        "mean": -0.0015,
+        "ci95": [
+          -0.0017,
+          -0.0012
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_burst": {
+        "mean": -0.0023,
+        "ci95": [
+          -0.0026,
+          -0.0019
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_calm": {
+        "mean": -0.0008,
+        "ci95": [
+          -0.0011,
+          -0.0005
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "ece": {
+        "mean": -0.0012,
+        "ci95": [
+          -0.0035,
+          0.0012
+        ],
+        "wins": 5,
+        "n": 10
+      }
+    },
+    "film_gate_minus_learned_gate_perdim": {
+      "auroc": {
+        "mean": 0.0089,
+        "ci95": [
+          0.0063,
+          0.0114
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "auroc_burst": {
+        "mean": 0.0076,
+        "ci95": [
+          0.0048,
+          0.0104
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "mse": {
+        "mean": -0.012,
+        "ci95": [
+          -0.0129,
+          -0.0111
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_burst": {
+        "mean": -0.0108,
+        "ci95": [
+          -0.0119,
+          -0.0097
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_calm": {
+        "mean": -0.013,
+        "ci95": [
+          -0.014,
+          -0.0121
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "ece": {
+        "mean": -0.0087,
+        "ci95": [
+          -0.0142,
+          -0.0032
+        ],
+        "wins": 2,
+        "n": 10
+      }
+    },
+    "film_gate_minus_iwwa_encoder_trust_gate": {
+      "auroc": {
+        "mean": 0.0104,
+        "ci95": [
+          0.0089,
+          0.012
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "auroc_burst": {
+        "mean": 0.0157,
+        "ci95": [
+          0.0141,
+          0.0173
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "mse": {
+        "mean": -0.0076,
+        "ci95": [
+          -0.0083,
+          -0.0068
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_burst": {
+        "mean": -0.0089,
+        "ci95": [
+          -0.0098,
+          -0.008
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_calm": {
+        "mean": -0.0065,
+        "ci95": [
+          -0.0073,
+          -0.0057
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "ece": {
+        "mean": -0.0042,
+        "ci95": [
+          -0.0069,
+          -0.0014
+        ],
+        "wins": 2,
+        "n": 10
+      }
+    },
+    "film_gate_minus_film_no_context": {
+      "auroc": {
+        "mean": 0.0049,
+        "ci95": [
+          0.004,
+          0.0058
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "auroc_burst": {
+        "mean": 0.0099,
+        "ci95": [
+          0.0077,
+          0.012
+        ],
+        "wins": 10,
+        "n": 10
+      },
+      "mse": {
+        "mean": -0.0023,
+        "ci95": [
+          -0.0026,
+          -0.002
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_burst": {
+        "mean": -0.0041,
+        "ci95": [
+          -0.0046,
+          -0.0037
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "mse_calm": {
+        "mean": -0.0007,
+        "ci95": [
+          -0.0009,
+          -0.0005
+        ],
+        "wins": 0,
+        "n": 10
+      },
+      "ece": {
+        "mean": -0.001,
+        "ci95": [
+          -0.0034,
+          0.0013
+        ],
+        "wins": 4,
+        "n": 10
+      }
+    },
+    "film_gate_minus_film_rel_only": {
+      "auroc": {
+        "mean": 0.0001,
+        "ci95": [
+          -0.0005,
+          0.0006
+        ],
+        "wins": 5,
+        "n": 10
+      },
+      "auroc_burst": {
+        "mean": 0.0001,
+        "ci95": [
+          -0.0008,
+          0.001
+        ],
+        "wins": 7,
+        "n": 10
+      },
+      "mse": {
+        "mean": -0.0001,
+        "ci95": [
+          -0.0002,
+          0.0
+        ],
+        "wins": 2,
+        "n": 10
+      },
+      "mse_burst": {
+        "mean": -0.0001,
+        "ci95": [
+          -0.0002,
+          0.0
+        ],
+        "wins": 3,
+        "n": 10
+      },
+      "mse_calm": {
+        "mean": -0.0001,
+        "ci95": [
+          -0.0003,
+          0.0001
+        ],
+        "wins": 3,
+        "n": 10
+      },
+      "ece": {
+        "mean": -0.001,
+        "ci95": [
+          -0.003,
+          0.001
+        ],
+        "wins": 3,
+        "n": 10
+      }
+    }
+  },
+  "all_pass": true
+}

@@ -1,0 +1,1768 @@
+{
+  "meta": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rep_dim_per_modality": 12,
+    "note": "模擬、探索性；P1-6 為行為層模擬，不宣稱真實系統能力"
+  },
+  "p1_5": {
+    "summary": {
+      "multi": {
+        "input_dim": 36,
+        "clean_mse": {
+          "mean": 0.014,
+          "std": 0.0002
+        },
+        "faulty_mix_mse": {
+          "mean": 0.035,
+          "std": 0.0023
+        },
+        "faulty_subset_mse": {
+          "mean": 0.0657,
+          "std": 0.0047
+        },
+        "clean_subset_mse": {
+          "mean": 0.0139,
+          "std": 0.0002
+        }
+      },
+      "multi_no_residual": {
+        "input_dim": 36,
+        "clean_mse": {
+          "mean": 0.0143,
+          "std": 0.0002
+        },
+        "faulty_mix_mse": {
+          "mean": 0.0373,
+          "std": 0.0028
+        },
+        "faulty_subset_mse": {
+          "mean": 0.071,
+          "std": 0.006
+        },
+        "clean_subset_mse": {
+          "mean": 0.0143,
+          "std": 0.0002
+        }
+      },
+      "multi_no_temporal": {
+        "input_dim": 36,
+        "clean_mse": {
+          "mean": 0.0192,
+          "std": 0.0002
+        },
+        "faulty_mix_mse": {
+          "mean": 0.04,
+          "std": 0.0025
+        },
+        "faulty_subset_mse": {
+          "mean": 0.0705,
+          "std": 0.0049
+        },
+        "clean_subset_mse": {
+          "mean": 0.0191,
+          "std": 0.0003
+        }
+      },
+      "single_label": {
+        "input_dim": 36,
+        "clean_mse": {
+          "mean": 0.0501,
+          "std": 0.0007
+        },
+        "faulty_mix_mse": {
+          "mean": 0.0949,
+          "std": 0.0031
+        },
+        "faulty_subset_mse": {
+          "mean": 0.161,
+          "std": 0.0078
+        },
+        "clean_subset_mse": {
+          "mean": 0.0498,
+          "std": 0.0011
+        }
+      },
+      "avg_compress": {
+        "input_dim": 36,
+        "clean_mse": {
+          "mean": 0.0451,
+          "std": 0.0006
+        },
+        "faulty_mix_mse": {
+          "mean": 0.1063,
+          "std": 0.004
+        },
+        "faulty_subset_mse": {
+          "mean": 0.1962,
+          "std": 0.0098
+        },
+        "clean_subset_mse": {
+          "mean": 0.0448,
+          "std": 0.001
+        }
+      },
+      "pca_equal_dim": {
+        "input_dim": 36,
+        "clean_mse": {
+          "mean": 0.0067,
+          "std": 0.0001
+        },
+        "faulty_mix_mse": {
+          "mean": 0.0124,
+          "std": 0.0003
+        },
+        "faulty_subset_mse": {
+          "mean": 0.0209,
+          "std": 0.0006
+        },
+        "clean_subset_mse": {
+          "mean": 0.0066,
+          "std": 0.0001
+        }
+      },
+      "raw_full": {
+        "input_dim": 52,
+        "clean_mse": {
+          "mean": 0.0113,
+          "std": 0.0002
+        },
+        "faulty_mix_mse": {
+          "mean": 0.0177,
+          "std": 0.0007
+        },
+        "faulty_subset_mse": {
+          "mean": 0.027,
+          "std": 0.0013
+        },
+        "clean_subset_mse": {
+          "mean": 0.0113,
+          "std": 0.0004
+        }
+      }
+    },
+    "paired_diff_vs_multi": {
+      "multi_no_residual_minus_multi": {
+        "clean_mse": {
+          "mean_diff": 0.0004,
+          "ci95": [
+            0.0003,
+            0.0004
+          ]
+        },
+        "faulty_subset_mse": {
+          "mean_diff": 0.0053,
+          "ci95": [
+            0.0039,
+            0.0067
+          ]
+        }
+      },
+      "multi_no_temporal_minus_multi": {
+        "clean_mse": {
+          "mean_diff": 0.0053,
+          "ci95": [
+            0.0051,
+            0.0054
+          ]
+        },
+        "faulty_subset_mse": {
+          "mean_diff": 0.0048,
+          "ci95": [
+            0.0044,
+            0.0052
+          ]
+        }
+      },
+      "single_label_minus_multi": {
+        "clean_mse": {
+          "mean_diff": 0.0361,
+          "ci95": [
+            0.0356,
+            0.0367
+          ]
+        },
+        "faulty_subset_mse": {
+          "mean_diff": 0.0953,
+          "ci95": [
+            0.0882,
+            0.1024
+          ]
+        }
+      },
+      "avg_compress_minus_multi": {
+        "clean_mse": {
+          "mean_diff": 0.0311,
+          "ci95": [
+            0.0306,
+            0.0316
+          ]
+        },
+        "faulty_subset_mse": {
+          "mean_diff": 0.1305,
+          "ci95": [
+            0.1227,
+            0.1383
+          ]
+        }
+      },
+      "pca_equal_dim_minus_multi": {
+        "clean_mse": {
+          "mean_diff": -0.0073,
+          "ci95": [
+            -0.0075,
+            -0.0071
+          ]
+        },
+        "faulty_subset_mse": {
+          "mean_diff": -0.0448,
+          "ci95": [
+            -0.0483,
+            -0.0413
+          ]
+        }
+      },
+      "raw_full_minus_multi": {
+        "clean_mse": {
+          "mean_diff": -0.0026,
+          "ci95": [
+            -0.0029,
+            -0.0023
+          ]
+        },
+        "faulty_subset_mse": {
+          "mean_diff": -0.0387,
+          "ci95": [
+            -0.042,
+            -0.0353
+          ]
+        }
+      }
+    },
+    "runs": [
+      {
+        "multi": {
+          "clean_mse": 0.01421375556700012,
+          "faulty_mix_mse": 0.03775521496404375,
+          "faulty_subset_mse": 0.07091339036818772,
+          "clean_subset_mse": 0.01408704006117149,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.014545698816287863,
+          "faulty_mix_mse": 0.03992305860471059,
+          "faulty_subset_mse": 0.07570776929945638,
+          "clean_subset_mse": 0.014380073164502152,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.019484194925430395,
+          "faulty_mix_mse": 0.043240415148083994,
+          "faulty_subset_mse": 0.07657748159672942,
+          "clean_subset_mse": 0.019444548522786962,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.04972231195050972,
+          "faulty_mix_mse": 0.0969328860018581,
+          "faulty_subset_mse": 0.16297576311060982,
+          "clean_subset_mse": 0.049791740644882815,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.044650380331894196,
+          "faulty_mix_mse": 0.10978161584783175,
+          "faulty_subset_mse": 0.20135542486171237,
+          "clean_subset_mse": 0.0444165919330395,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.006648588210009618,
+          "faulty_mix_mse": 0.01265278051205326,
+          "faulty_subset_mse": 0.02105396192191416,
+          "clean_subset_mse": 0.006656050336891195,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.01139699451279481,
+          "faulty_mix_mse": 0.017935902171885957,
+          "faulty_subset_mse": 0.026847556253698633,
+          "clean_subset_mse": 0.011574798615630636,
+          "input_dim": 52
+        }
+      },
+      {
+        "multi": {
+          "clean_mse": 0.014105023526696297,
+          "faulty_mix_mse": 0.031833083104175236,
+          "faulty_subset_mse": 0.06038913315422773,
+          "clean_subset_mse": 0.013994250863321967,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.014500795708741632,
+          "faulty_mix_mse": 0.033770337459243356,
+          "faulty_subset_mse": 0.0647883450854222,
+          "clean_subset_mse": 0.014393531720387535,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.019131558309398503,
+          "faulty_mix_mse": 0.03684381587712276,
+          "faulty_subset_mse": 0.06570336685348928,
+          "clean_subset_mse": 0.018815388012926277,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.050554037250939654,
+          "faulty_mix_mse": 0.0972454733395941,
+          "faulty_subset_mse": 0.17240951374399566,
+          "clean_subset_mse": 0.05029084533716942,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.04578108298513926,
+          "faulty_mix_mse": 0.10554594922600495,
+          "faulty_subset_mse": 0.2011637950263076,
+          "clean_subset_mse": 0.045813923701689165,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.006747499620879378,
+          "faulty_mix_mse": 0.012321627821223018,
+          "faulty_subset_mse": 0.021149811979550494,
+          "clean_subset_mse": 0.006806702055379132,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.011178224519180697,
+          "faulty_mix_mse": 0.016982640000321857,
+          "faulty_subset_mse": 0.026501338990067236,
+          "clean_subset_mse": 0.011036352816638515,
+          "input_dim": 52
+        }
+      },
+      {
+        "multi": {
+          "clean_mse": 0.013826853791461171,
+          "faulty_mix_mse": 0.0357066799541359,
+          "faulty_subset_mse": 0.06563961562592793,
+          "clean_subset_mse": 0.01353702960018027,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.01415102742932414,
+          "faulty_mix_mse": 0.03777730262748953,
+          "faulty_subset_mse": 0.07009786550907103,
+          "clean_subset_mse": 0.013839270414934398,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.019207005299458728,
+          "faulty_mix_mse": 0.040864043584848145,
+          "faulty_subset_mse": 0.07061864637705564,
+          "clean_subset_mse": 0.018826474414988623,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.04970553340086898,
+          "faulty_mix_mse": 0.09566543310570014,
+          "faulty_subset_mse": 0.15909936314537682,
+          "clean_subset_mse": 0.048683470996244205,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.04445293369449453,
+          "faulty_mix_mse": 0.10502438104345486,
+          "faulty_subset_mse": 0.1881835464604585,
+          "clean_subset_mse": 0.043433040947832506,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.00672606159938478,
+          "faulty_mix_mse": 0.0124270825112548,
+          "faulty_subset_mse": 0.020165980780917685,
+          "clean_subset_mse": 0.0066953136448639275,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.011309048542910422,
+          "faulty_mix_mse": 0.017679777871599734,
+          "faulty_subset_mse": 0.026349833837733812,
+          "clean_subset_mse": 0.011258352608605745,
+          "input_dim": 52
+        }
+      },
+      {
+        "multi": {
+          "clean_mse": 0.01403008868204528,
+          "faulty_mix_mse": 0.03275449170821616,
+          "faulty_subset_mse": 0.06092691473353268,
+          "clean_subset_mse": 0.014089968723031396,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.014464126181406859,
+          "faulty_mix_mse": 0.035199601700471435,
+          "faulty_subset_mse": 0.06635701738767356,
+          "clean_subset_mse": 0.014557490060654243,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.019319238348294302,
+          "faulty_mix_mse": 0.037513955355578596,
+          "faulty_subset_mse": 0.06487662380650856,
+          "clean_subset_mse": 0.01938590318983364,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.050538856610101504,
+          "faulty_mix_mse": 0.08998282949834772,
+          "faulty_subset_mse": 0.14875878741394352,
+          "clean_subset_mse": 0.05104314665651076,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.0454791577427255,
+          "faulty_mix_mse": 0.1001184987375783,
+          "faulty_subset_mse": 0.18199081914992166,
+          "clean_subset_mse": 0.04587723575450462,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.006636192393863789,
+          "faulty_mix_mse": 0.0119336321413889,
+          "faulty_subset_mse": 0.019918597575799012,
+          "clean_subset_mse": 0.006643509571792174,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.01138790972697308,
+          "faulty_mix_mse": 0.01717508077339231,
+          "faulty_subset_mse": 0.025801940909104013,
+          "clean_subset_mse": 0.011459696294454461,
+          "input_dim": 52
+        }
+      },
+      {
+        "multi": {
+          "clean_mse": 0.013484372907569146,
+          "faulty_mix_mse": 0.0371243228853784,
+          "faulty_subset_mse": 0.07077205844000345,
+          "clean_subset_mse": 0.013645172948280097,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.013879509421669267,
+          "faulty_mix_mse": 0.03993493541015362,
+          "faulty_subset_mse": 0.07715166664098089,
+          "clean_subset_mse": 0.013965365739746138,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.01886020146706861,
+          "faulty_mix_mse": 0.04206331225551901,
+          "faulty_subset_mse": 0.07528870126179986,
+          "clean_subset_mse": 0.018878872728216072,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.049682446101251096,
+          "faulty_mix_mse": 0.09176059876272638,
+          "faulty_subset_mse": 0.15328400923766067,
+          "clean_subset_mse": 0.04883000164014913,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.04459719086137734,
+          "faulty_mix_mse": 0.10291071167877398,
+          "faulty_subset_mse": 0.18757799787972035,
+          "clean_subset_mse": 0.043830483107315674,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.0065120527343022205,
+          "faulty_mix_mse": 0.012569897185427338,
+          "faulty_subset_mse": 0.02135559244140696,
+          "clean_subset_mse": 0.006439301684225938,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.011414991730914122,
+          "faulty_mix_mse": 0.017649777188630707,
+          "faulty_subset_mse": 0.02661535015973095,
+          "clean_subset_mse": 0.01139366430047757,
+          "input_dim": 52
+        }
+      },
+      {
+        "multi": {
+          "clean_mse": 0.014141946926391676,
+          "faulty_mix_mse": 0.032618259919405444,
+          "faulty_subset_mse": 0.060593263439950515,
+          "clean_subset_mse": 0.014007079392415009,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.014412964573157765,
+          "faulty_mix_mse": 0.033917021672425864,
+          "faulty_subset_mse": 0.06348154143984172,
+          "clean_subset_mse": 0.014248369470789503,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.0191365071858497,
+          "faulty_mix_mse": 0.037264163267618014,
+          "faulty_subset_mse": 0.0650710929015663,
+          "clean_subset_mse": 0.01876479875677314,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.04920722811150375,
+          "faulty_mix_mse": 0.09321873923988945,
+          "faulty_subset_mse": 0.1602388437479618,
+          "clean_subset_mse": 0.04863167554134672,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.0445285352879089,
+          "faulty_mix_mse": 0.10704094992882003,
+          "faulty_subset_mse": 0.20116591005771303,
+          "clean_subset_mse": 0.044421596770630616,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.00662555617178758,
+          "faulty_mix_mse": 0.012249292617597406,
+          "faulty_subset_mse": 0.020852463341131625,
+          "clean_subset_mse": 0.006525784367719102,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.010902271323725133,
+          "faulty_mix_mse": 0.017193324243794394,
+          "faulty_subset_mse": 0.02700006785232882,
+          "clean_subset_mse": 0.010669104307725276,
+          "input_dim": 52
+        }
+      },
+      {
+        "multi": {
+          "clean_mse": 0.013945311902484148,
+          "faulty_mix_mse": 0.036897913385332486,
+          "faulty_subset_mse": 0.07052830100868848,
+          "clean_subset_mse": 0.013911486827954489,
+          "input_dim": 36
+        },
+        "multi_no_residual": {
+          "clean_mse": 0.014397828441303948,
+          "faulty_mix_mse": 0.04081916442918144,
+          "faulty_subset_mse": 0.07945071153432323,
+          "clean_subset_mse": 0.014414436946542441,
+          "input_dim": 36
+        },
+        "multi_no_temporal": {
+          "clean_mse": 0.01958288748280006,
+          "faulty_mix_mse": 0.04210819881119719,
+          "faulty_subset_mse": 0.0752650313476852,
+          "clean_subset_mse": 0.019445447952924248,
+          "input_dim": 36
+        },
+        "single_label": {
+          "clean_mse": 0.0513102952640006,
+          "faulty_mix_mse": 0.09950865180699804,
+          "faulty_subset_mse": 0.16989438719165853,
+          "clean_subset_mse": 0.051399883177078595,
+          "input_dim": 36
+        },
+        "avg_compress": {
+          "clean_mse": 0.045885516962141576,
+          "faulty_mix_mse": 0.1133659381120216,
+          "faulty_subset_mse": 0.2120131460791636,
+          "clean_subset_mse": 0.04594040539373937,
+          "input_dim": 36
+        },
+        "pca_equal_dim": {
+          "clean_mse": 0.006711523164138961,
+          "faulty_mix_mse": 0.012791454814528154,
+          "faulty_subset_mse": 0.02160630217950813,
+          "clean_subset_mse": 0.006766491800753959,
+          "input_dim": 36
+        },
+        "raw_full": {
+          "clean_mse": 0.011752665566247973,
+          "faulty_mix_mse": 0.019235671774445556,
+          "faulty_subset_mse": 0.030036724531155325,
+          "clean_subset_mse": 0.011853134031643928,
+          "input_dim": 52
+        }
+      }
+    ]
+  },
+  "p1_6": {
+    "summary": {
+      "always_infer": {
+        "escalation_rate_of_inferred": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "escalation_rate_pressure": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unknown_recognition_uncompensable": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "answer_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "accuracy_answered": {
+          "mean": 0.7187,
+          "std": 0.0104
+        },
+        "accuracy_all": {
+          "mean": 0.7187,
+          "std": 0.0104
+        },
+        "inference_accuracy": {
+          "mean": 0.7187,
+          "std": 0.0104
+        },
+        "cost_per_query": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "observe_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "infer_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unknown_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "fail_false_coverage_infer_uncomp": {
+          "mean": 896.2857,
+          "std": 29.7308
+        },
+        "fail_pressure_infer_wrong": {
+          "mean": 414.0,
+          "std": 23.7787
+        },
+        "fail_unknown_though_inferable": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "fail_observe_wrong": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "always_observe": {
+        "escalation_rate_of_inferred": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "escalation_rate_pressure": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unknown_recognition_uncompensable": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "answer_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "accuracy_answered": {
+          "mean": 0.8122,
+          "std": 0.0068
+        },
+        "accuracy_all": {
+          "mean": 0.8122,
+          "std": 0.0068
+        },
+        "inference_accuracy": {
+          "mean": 0.702,
+          "std": 0.0108
+        },
+        "cost_per_query": {
+          "mean": 0.4978,
+          "std": 0.0135
+        },
+        "observe_rate": {
+          "mean": 0.3982,
+          "std": 0.0084
+        },
+        "infer_rate": {
+          "mean": 0.6018,
+          "std": 0.0084
+        },
+        "unknown_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "fail_false_coverage_infer_uncomp": {
+          "mean": 896.2857,
+          "std": 29.7308
+        },
+        "fail_pressure_infer_wrong": {
+          "mean": 265.0,
+          "std": 23.446
+        },
+        "fail_unknown_though_inferable": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "fail_observe_wrong": {
+          "mean": 25.2857,
+          "std": 4.1305
+        }
+      },
+      "random": {
+        "escalation_rate_of_inferred": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "escalation_rate_pressure": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "unknown_recognition_uncompensable": {
+          "mean": 0.3311,
+          "std": 0.008
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.6689,
+          "std": 0.008
+        },
+        "answer_rate": {
+          "mean": 0.6687,
+          "std": 0.0083
+        },
+        "accuracy_answered": {
+          "mean": 0.7664,
+          "std": 0.013
+        },
+        "accuracy_all": {
+          "mean": 0.5126,
+          "std": 0.0131
+        },
+        "inference_accuracy": {
+          "mean": 0.7144,
+          "std": 0.0153
+        },
+        "cost_per_query": {
+          "mean": 0.1622,
+          "std": 0.0099
+        },
+        "observe_rate": {
+          "mean": 0.1302,
+          "std": 0.0072
+        },
+        "infer_rate": {
+          "mean": 0.5385,
+          "std": 0.0086
+        },
+        "unknown_rate": {
+          "mean": 0.3313,
+          "std": 0.0083
+        },
+        "fail_false_coverage_infer_uncomp": {
+          "mean": 599.2857,
+          "std": 14.1796
+        },
+        "fail_pressure_infer_wrong": {
+          "mean": 225.8571,
+          "std": 17.324
+        },
+        "fail_unknown_though_inferable": {
+          "mean": 296.1429,
+          "std": 10.9731
+        },
+        "fail_observe_wrong": {
+          "mean": 7.1429,
+          "std": 3.0439
+        }
+      },
+      "iwwa": {
+        "escalation_rate_of_inferred": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "escalation_rate_pressure": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unknown_recognition_uncompensable": {
+          "mean": 0.9983,
+          "std": 0.0013
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.0017,
+          "std": 0.0013
+        },
+        "answer_rate": {
+          "mean": 0.6099,
+          "std": 0.0073
+        },
+        "accuracy_answered": {
+          "mean": 0.8586,
+          "std": 0.0069
+        },
+        "accuracy_all": {
+          "mean": 0.5236,
+          "std": 0.0089
+        },
+        "inference_accuracy": {
+          "mean": 0.832,
+          "std": 0.0077
+        },
+        "cost_per_query": {
+          "mean": 0.1136,
+          "std": 0.0064
+        },
+        "observe_rate": {
+          "mean": 0.1136,
+          "std": 0.0051
+        },
+        "infer_rate": {
+          "mean": 0.4962,
+          "std": 0.0066
+        },
+        "unknown_rate": {
+          "mean": 0.3901,
+          "std": 0.0073
+        },
+        "fail_false_coverage_infer_uncomp": {
+          "mean": 1.5714,
+          "std": 1.178
+        },
+        "fail_pressure_infer_wrong": {
+          "mean": 175.1429,
+          "std": 7.9719
+        },
+        "fail_unknown_though_inferable": {
+          "mean": 76.2857,
+          "std": 7.2843
+        },
+        "fail_observe_wrong": {
+          "mean": 8.7143,
+          "std": 3.0573
+        }
+      }
+    },
+    "iwwa_tau_sweep": {
+      "0.65": {
+        "cost_per_query": {
+          "mean": 0.01,
+          "std": 0.0017
+        },
+        "accuracy_answered": {
+          "mean": 0.8106,
+          "std": 0.0123
+        },
+        "accuracy_all": {
+          "mean": 0.5465,
+          "std": 0.0126
+        },
+        "answer_rate": {
+          "mean": 0.6741,
+          "std": 0.0077
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.037,
+          "std": 0.0046
+        }
+      },
+      "0.75": {
+        "cost_per_query": {
+          "mean": 0.0714,
+          "std": 0.0047
+        },
+        "accuracy_answered": {
+          "mean": 0.84,
+          "std": 0.0101
+        },
+        "accuracy_all": {
+          "mean": 0.5366,
+          "std": 0.0113
+        },
+        "answer_rate": {
+          "mean": 0.6387,
+          "std": 0.0077
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.0059,
+          "std": 0.0024
+        }
+      },
+      "0.8": {
+        "cost_per_query": {
+          "mean": 0.1136,
+          "std": 0.0064
+        },
+        "accuracy_answered": {
+          "mean": 0.8586,
+          "std": 0.0069
+        },
+        "accuracy_all": {
+          "mean": 0.5236,
+          "std": 0.0089
+        },
+        "answer_rate": {
+          "mean": 0.6099,
+          "std": 0.0073
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.0017,
+          "std": 0.0013
+        }
+      },
+      "0.85": {
+        "cost_per_query": {
+          "mean": 0.1563,
+          "std": 0.0064
+        },
+        "accuracy_answered": {
+          "mean": 0.8791,
+          "std": 0.006
+        },
+        "accuracy_all": {
+          "mean": 0.5017,
+          "std": 0.0069
+        },
+        "answer_rate": {
+          "mean": 0.5707,
+          "std": 0.0047
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.0002,
+          "std": 0.0004
+        }
+      },
+      "0.92": {
+        "cost_per_query": {
+          "mean": 0.2193,
+          "std": 0.0094
+        },
+        "accuracy_answered": {
+          "mean": 0.9119,
+          "std": 0.006
+        },
+        "accuracy_all": {
+          "mean": 0.4429,
+          "std": 0.009
+        },
+        "answer_rate": {
+          "mean": 0.4857,
+          "std": 0.0071
+        },
+        "uncompensable_false_report_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      }
+    },
+    "runs": [
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.7353333333333333,
+          "accuracy_all": 0.7353333333333333,
+          "inference_accuracy": 0.7353333333333333,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 838,
+          "fail_pressure_infer_wrong": 370,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.827,
+          "accuracy_all": 0.827,
+          "inference_accuracy": 0.7215332581736189,
+          "cost_per_query": 0.510737328894202,
+          "observe_rate": 0.4086666666666667,
+          "infer_rate": 0.5913333333333334,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 838,
+          "fail_pressure_infer_wrong": 215,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 25
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.315035799522673,
+          "uncompensable_false_report_rate": 0.684964200477327,
+          "answer_rate": 0.6793333333333333,
+          "accuracy_answered": 0.7855740922473012,
+          "accuracy_all": 0.5336666666666666,
+          "inference_accuracy": 0.7330037082818294,
+          "cost_per_query": 0.17543471676906547,
+          "observe_rate": 0.14,
+          "infer_rate": 0.5393333333333333,
+          "unknown_rate": 0.32066666666666666,
+          "fail_false_coverage_infer_uncomp": 574,
+          "fail_pressure_infer_wrong": 199,
+          "fail_unknown_though_inferable": 297,
+          "fail_observe_wrong": 5
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 0.9988066825775657,
+          "uncompensable_false_report_rate": 0.0011933174224343676,
+          "answer_rate": 0.621,
+          "accuracy_answered": 0.8652710681696189,
+          "accuracy_all": 0.5373333333333333,
+          "inference_accuracy": 0.8410725964682799,
+          "cost_per_query": 0.10935813285195692,
+          "observe_rate": 0.11133333333333334,
+          "infer_rate": 0.5096666666666667,
+          "unknown_rate": 0.379,
+          "fail_false_coverage_infer_uncomp": 1,
+          "fail_pressure_infer_wrong": 174,
+          "fail_unknown_though_inferable": 85,
+          "fail_observe_wrong": 8
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.008311406199055418,
+            "accuracy_answered": 0.8261709319169483,
+            "accuracy_all": 0.5703333333333334,
+            "answer_rate": 0.6903333333333334,
+            "uncompensable_false_report_rate": 0.041766109785202864
+          },
+          "0.75": {
+            "cost_per_query": 0.07043430395350878,
+            "accuracy_answered": 0.8507920286152274,
+            "accuracy_all": 0.555,
+            "answer_rate": 0.6523333333333333,
+            "uncompensable_false_report_rate": 0.0059665871121718375
+          },
+          "0.8": {
+            "cost_per_query": 0.10935813285195692,
+            "accuracy_answered": 0.8652710681696189,
+            "accuracy_all": 0.5373333333333333,
+            "answer_rate": 0.621,
+            "uncompensable_false_report_rate": 0.0011933174224343676
+          },
+          "0.85": {
+            "cost_per_query": 0.14831753261430655,
+            "accuracy_answered": 0.8863109048723898,
+            "accuracy_all": 0.5093333333333333,
+            "answer_rate": 0.5746666666666667,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.92": {
+            "cost_per_query": 0.22093410016786882,
+            "accuracy_answered": 0.9196732471068755,
+            "accuracy_all": 0.4503333333333333,
+            "answer_rate": 0.48966666666666664,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      },
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.705,
+          "accuracy_all": 0.705,
+          "inference_accuracy": 0.705,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 899,
+          "fail_pressure_infer_wrong": 444,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.81,
+          "accuracy_all": 0.81,
+          "inference_accuracy": 0.6917885264341957,
+          "cost_per_query": 0.5163237773310657,
+          "observe_rate": 0.4073333333333333,
+          "infer_rate": 0.5926666666666667,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 899,
+          "fail_pressure_infer_wrong": 283,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 22
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.3337041156840934,
+          "uncompensable_false_report_rate": 0.6662958843159066,
+          "answer_rate": 0.6536666666666666,
+          "accuracy_answered": 0.7470678225395206,
+          "accuracy_all": 0.48833333333333334,
+          "inference_accuracy": 0.6876991714467814,
+          "cost_per_query": 0.16577662998983925,
+          "observe_rate": 0.13066666666666665,
+          "infer_rate": 0.523,
+          "unknown_rate": 0.3463333333333333,
+          "fail_false_coverage_infer_uncomp": 599,
+          "fail_pressure_infer_wrong": 247,
+          "fail_unknown_though_inferable": 316,
+          "fail_observe_wrong": 6
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 1.0,
+          "uncompensable_false_report_rate": 0.0,
+          "answer_rate": 0.6073333333333333,
+          "accuracy_answered": 0.8457738748627881,
+          "accuracy_all": 0.5136666666666667,
+          "inference_accuracy": 0.8184263618022865,
+          "cost_per_query": 0.11101515326932047,
+          "observe_rate": 0.11166666666666666,
+          "infer_rate": 0.49566666666666664,
+          "unknown_rate": 0.39266666666666666,
+          "fail_false_coverage_infer_uncomp": 0,
+          "fail_pressure_infer_wrong": 184,
+          "fail_unknown_though_inferable": 76,
+          "fail_observe_wrong": 11
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.008421737980319186,
+            "accuracy_answered": 0.7928994082840237,
+            "accuracy_all": 0.536,
+            "answer_rate": 0.676,
+            "uncompensable_false_report_rate": 0.03225806451612903
+          },
+          "0.75": {
+            "cost_per_query": 0.06718408615874392,
+            "accuracy_answered": 0.8242677824267782,
+            "accuracy_all": 0.5253333333333333,
+            "answer_rate": 0.6373333333333333,
+            "uncompensable_false_report_rate": 0.0011123470522803114
+          },
+          "0.8": {
+            "cost_per_query": 0.11101515326932047,
+            "accuracy_answered": 0.8457738748627881,
+            "accuracy_all": 0.5136666666666667,
+            "answer_rate": 0.6073333333333333,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.85": {
+            "cost_per_query": 0.15962128624898234,
+            "accuracy_answered": 0.8708920187793427,
+            "accuracy_all": 0.49466666666666664,
+            "answer_rate": 0.568,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.92": {
+            "cost_per_query": 0.21864496716817067,
+            "accuracy_answered": 0.9082696316886727,
+            "accuracy_all": 0.43566666666666665,
+            "answer_rate": 0.4796666666666667,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      },
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.7253333333333334,
+          "accuracy_all": 0.7253333333333334,
+          "inference_accuracy": 0.7253333333333334,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 874,
+          "fail_pressure_infer_wrong": 410,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.8086666666666666,
+          "accuracy_all": 0.8086666666666666,
+          "inference_accuracy": 0.6907158836689038,
+          "cost_per_query": 0.4989835264864014,
+          "observe_rate": 0.404,
+          "infer_rate": 0.596,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 874,
+          "fail_pressure_infer_wrong": 277,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 21
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.32494279176201374,
+          "uncompensable_false_report_rate": 0.6750572082379863,
+          "answer_rate": 0.6723333333333333,
+          "accuracy_answered": 0.7719385225582548,
+          "accuracy_all": 0.519,
+          "inference_accuracy": 0.7151780137414117,
+          "cost_per_query": 0.168110026509962,
+          "observe_rate": 0.13866666666666666,
+          "infer_rate": 0.5336666666666666,
+          "unknown_rate": 0.32766666666666666,
+          "fail_false_coverage_infer_uncomp": 590,
+          "fail_pressure_infer_wrong": 229,
+          "fail_unknown_though_inferable": 307,
+          "fail_observe_wrong": 4
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 1.0,
+          "uncompensable_false_report_rate": 0.0,
+          "answer_rate": 0.611,
+          "accuracy_answered": 0.867430441898527,
+          "accuracy_all": 0.53,
+          "inference_accuracy": 0.8414390406395736,
+          "cost_per_query": 0.10741232432483683,
+          "observe_rate": 0.11066666666666666,
+          "infer_rate": 0.5003333333333333,
+          "unknown_rate": 0.389,
+          "fail_false_coverage_infer_uncomp": 0,
+          "fail_pressure_infer_wrong": 162,
+          "fail_unknown_though_inferable": 81,
+          "fail_observe_wrong": 5
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.009579475699770338,
+            "accuracy_answered": 0.8270750988142292,
+            "accuracy_all": 0.558,
+            "answer_rate": 0.6746666666666666,
+            "uncompensable_false_report_rate": 0.028604118993135013
+          },
+          "0.75": {
+            "cost_per_query": 0.06833298070737474,
+            "accuracy_answered": 0.8554342173686947,
+            "accuracy_all": 0.5483333333333333,
+            "answer_rate": 0.641,
+            "uncompensable_false_report_rate": 0.006864988558352402
+          },
+          "0.8": {
+            "cost_per_query": 0.10741232432483683,
+            "accuracy_answered": 0.867430441898527,
+            "accuracy_all": 0.53,
+            "answer_rate": 0.611,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.85": {
+            "cost_per_query": 0.15186685904028813,
+            "accuracy_answered": 0.8835457705677868,
+            "accuracy_all": 0.5083333333333333,
+            "answer_rate": 0.5753333333333334,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.92": {
+            "cost_per_query": 0.2166104626512143,
+            "accuracy_answered": 0.9166106254203094,
+            "accuracy_all": 0.4543333333333333,
+            "answer_rate": 0.49566666666666664,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      },
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.7243333333333334,
+          "accuracy_all": 0.7243333333333334,
+          "inference_accuracy": 0.7243333333333334,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 892,
+          "fail_pressure_infer_wrong": 410,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.815,
+          "accuracy_all": 0.815,
+          "inference_accuracy": 0.7091212458286985,
+          "cost_per_query": 0.5080048068759179,
+          "observe_rate": 0.40066666666666667,
+          "infer_rate": 0.5993333333333334,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 892,
+          "fail_pressure_infer_wrong": 253,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 32
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.3352017937219731,
+          "uncompensable_false_report_rate": 0.6647982062780269,
+          "answer_rate": 0.6736666666666666,
+          "accuracy_answered": 0.7723899059871351,
+          "accuracy_all": 0.5203333333333333,
+          "inference_accuracy": 0.7246913580246913,
+          "cost_per_query": 0.17201629195867818,
+          "observe_rate": 0.13366666666666666,
+          "infer_rate": 0.54,
+          "unknown_rate": 0.3263333333333333,
+          "fail_false_coverage_infer_uncomp": 593,
+          "fail_pressure_infer_wrong": 210,
+          "fail_unknown_though_inferable": 296,
+          "fail_observe_wrong": 14
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 0.9977578475336323,
+          "uncompensable_false_report_rate": 0.002242152466367713,
+          "answer_rate": 0.6146666666666667,
+          "accuracy_answered": 0.85412147505423,
+          "accuracy_all": 0.525,
+          "inference_accuracy": 0.8283031522468142,
+          "cost_per_query": 0.11723907973394186,
+          "observe_rate": 0.11766666666666667,
+          "infer_rate": 0.497,
+          "unknown_rate": 0.38533333333333336,
+          "fail_false_coverage_infer_uncomp": 2,
+          "fail_pressure_infer_wrong": 175,
+          "fail_unknown_though_inferable": 76,
+          "fail_observe_wrong": 13
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.009228440226413693,
+            "accuracy_answered": 0.8125618199802176,
+            "accuracy_all": 0.5476666666666666,
+            "answer_rate": 0.674,
+            "uncompensable_false_report_rate": 0.03699551569506727
+          },
+          "0.75": {
+            "cost_per_query": 0.07247465410378949,
+            "accuracy_answered": 0.8335933437337494,
+            "accuracy_all": 0.5343333333333333,
+            "answer_rate": 0.641,
+            "uncompensable_false_report_rate": 0.005605381165919282
+          },
+          "0.8": {
+            "cost_per_query": 0.11723907973394186,
+            "accuracy_answered": 0.85412147505423,
+            "accuracy_all": 0.525,
+            "answer_rate": 0.6146666666666667,
+            "uncompensable_false_report_rate": 0.002242152466367713
+          },
+          "0.85": {
+            "cost_per_query": 0.15623856289596816,
+            "accuracy_answered": 0.875725900116144,
+            "accuracy_all": 0.5026666666666667,
+            "answer_rate": 0.574,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.92": {
+            "cost_per_query": 0.21814775556621324,
+            "accuracy_answered": 0.9141868512110727,
+            "accuracy_all": 0.44033333333333335,
+            "answer_rate": 0.4816666666666667,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      },
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.7113333333333334,
+          "accuracy_all": 0.7113333333333334,
+          "inference_accuracy": 0.7113333333333334,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 923,
+          "fail_pressure_infer_wrong": 442,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.8083333333333333,
+          "accuracy_all": 0.8083333333333333,
+          "inference_accuracy": 0.697648988518316,
+          "cost_per_query": 0.4875950141905754,
+          "observe_rate": 0.3903333333333333,
+          "infer_rate": 0.6096666666666667,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 923,
+          "fail_pressure_infer_wrong": 289,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 22
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.3412784398699892,
+          "uncompensable_false_report_rate": 0.6587215601300108,
+          "answer_rate": 0.6633333333333333,
+          "accuracy_answered": 0.7698492462311558,
+          "accuracy_all": 0.5106666666666667,
+          "inference_accuracy": 0.7200496585971446,
+          "cost_per_query": 0.1529983197261639,
+          "observe_rate": 0.12633333333333333,
+          "infer_rate": 0.537,
+          "unknown_rate": 0.33666666666666667,
+          "fail_false_coverage_infer_uncomp": 608,
+          "fail_pressure_infer_wrong": 229,
+          "fail_unknown_though_inferable": 286,
+          "fail_observe_wrong": 7
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 0.9967497291440953,
+          "uncompensable_false_report_rate": 0.0032502708559046588,
+          "answer_rate": 0.5986666666666667,
+          "accuracy_answered": 0.856347438752784,
+          "accuracy_all": 0.5126666666666667,
+          "inference_accuracy": 0.8293677770224337,
+          "cost_per_query": 0.11091324988305545,
+          "observe_rate": 0.10833333333333334,
+          "infer_rate": 0.49033333333333334,
+          "unknown_rate": 0.4013333333333333,
+          "fail_false_coverage_infer_uncomp": 3,
+          "fail_pressure_infer_wrong": 182,
+          "fail_unknown_though_inferable": 84,
+          "fail_observe_wrong": 7
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.010330879787056147,
+            "accuracy_answered": 0.8035175879396985,
+            "accuracy_all": 0.533,
+            "answer_rate": 0.6633333333333333,
+            "uncompensable_false_report_rate": 0.0390032502708559
+          },
+          "0.75": {
+            "cost_per_query": 0.07107023222351277,
+            "accuracy_answered": 0.8354632587859425,
+            "accuracy_all": 0.523,
+            "answer_rate": 0.626,
+            "uncompensable_false_report_rate": 0.009750812567713976
+          },
+          "0.8": {
+            "cost_per_query": 0.11091324988305545,
+            "accuracy_answered": 0.856347438752784,
+            "accuracy_all": 0.5126666666666667,
+            "answer_rate": 0.5986666666666667,
+            "uncompensable_false_report_rate": 0.0032502708559046588
+          },
+          "0.85": {
+            "cost_per_query": 0.15448073105995075,
+            "accuracy_answered": 0.8726415094339622,
+            "accuracy_all": 0.49333333333333335,
+            "answer_rate": 0.5653333333333334,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.92": {
+            "cost_per_query": 0.21971364165546417,
+            "accuracy_answered": 0.9052264808362369,
+            "accuracy_all": 0.433,
+            "answer_rate": 0.47833333333333333,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      },
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.7066666666666667,
+          "accuracy_all": 0.7066666666666667,
+          "inference_accuracy": 0.7066666666666667,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 927,
+          "fail_pressure_infer_wrong": 423,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.8043333333333333,
+          "accuracy_all": 0.8043333333333333,
+          "inference_accuracy": 0.69352204681546,
+          "cost_per_query": 0.4860569941554804,
+          "observe_rate": 0.38766666666666666,
+          "infer_rate": 0.6123333333333333,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 927,
+          "fail_pressure_infer_wrong": 277,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 24
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.33117583603020495,
+          "uncompensable_false_report_rate": 0.668824163969795,
+          "answer_rate": 0.6753333333333333,
+          "accuracy_answered": 0.7477788746298124,
+          "accuracy_all": 0.505,
+          "inference_accuracy": 0.6959662853702588,
+          "cost_per_query": 0.14998762898775564,
+          "observe_rate": 0.12166666666666667,
+          "infer_rate": 0.5536666666666666,
+          "unknown_rate": 0.32466666666666666,
+          "fail_false_coverage_infer_uncomp": 620,
+          "fail_pressure_infer_wrong": 250,
+          "fail_unknown_though_inferable": 285,
+          "fail_observe_wrong": 6
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 0.9967637540453075,
+          "uncompensable_false_report_rate": 0.003236245954692557,
+          "answer_rate": 0.6016666666666667,
+          "accuracy_answered": 0.8576177285318559,
+          "accuracy_all": 0.516,
+          "inference_accuracy": 0.8286879673691366,
+          "cost_per_query": 0.11126530087095297,
+          "observe_rate": 0.11133333333333334,
+          "infer_rate": 0.49033333333333334,
+          "unknown_rate": 0.3983333333333333,
+          "fail_false_coverage_infer_uncomp": 3,
+          "fail_pressure_infer_wrong": 183,
+          "fail_unknown_though_inferable": 65,
+          "fail_observe_wrong": 5
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.010198299849626474,
+            "accuracy_answered": 0.797914597815293,
+            "accuracy_all": 0.5356666666666666,
+            "answer_rate": 0.6713333333333333,
+            "uncompensable_false_report_rate": 0.037756202804746494
+          },
+          "0.75": {
+            "cost_per_query": 0.06818299225798206,
+            "accuracy_answered": 0.8354430379746836,
+            "accuracy_all": 0.528,
+            "answer_rate": 0.632,
+            "uncompensable_false_report_rate": 0.006472491909385114
+          },
+          "0.8": {
+            "cost_per_query": 0.11126530087095297,
+            "accuracy_answered": 0.8576177285318559,
+            "accuracy_all": 0.516,
+            "answer_rate": 0.6016666666666667,
+            "uncompensable_false_report_rate": 0.003236245954692557
+          },
+          "0.85": {
+            "cost_per_query": 0.1535035388840906,
+            "accuracy_answered": 0.8780343398460627,
+            "accuracy_all": 0.49433333333333335,
+            "answer_rate": 0.563,
+            "uncompensable_false_report_rate": 0.0010787486515641855
+          },
+          "0.92": {
+            "cost_per_query": 0.20307287993602338,
+            "accuracy_answered": 0.9026425591098748,
+            "accuracy_all": 0.43266666666666664,
+            "answer_rate": 0.47933333333333333,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      },
+      {
+        "always_infer": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.723,
+          "accuracy_all": 0.723,
+          "inference_accuracy": 0.723,
+          "cost_per_query": 0.0,
+          "observe_rate": 0.0,
+          "infer_rate": 1.0,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 921,
+          "fail_pressure_infer_wrong": 399,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 0
+        },
+        "always_observe": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.0,
+          "uncompensable_false_report_rate": 1.0,
+          "answer_rate": 1.0,
+          "accuracy_answered": 0.8123333333333334,
+          "accuracy_all": 0.8123333333333334,
+          "inference_accuracy": 0.7099236641221374,
+          "cost_per_query": 0.4772273173903221,
+          "observe_rate": 0.38866666666666666,
+          "infer_rate": 0.6113333333333333,
+          "unknown_rate": 0.0,
+          "fail_false_coverage_infer_uncomp": 921,
+          "fail_pressure_infer_wrong": 261,
+          "fail_unknown_though_inferable": 0,
+          "fail_observe_wrong": 31
+        },
+        "random": {
+          "escalation_rate_of_inferred": 1.0,
+          "escalation_rate_pressure": 1.0,
+          "unknown_recognition_uncompensable": 0.33659066232356133,
+          "uncompensable_false_report_rate": 0.6634093376764386,
+          "answer_rate": 0.6633333333333333,
+          "accuracy_answered": 0.7703517587939699,
+          "accuracy_all": 0.511,
+          "inference_accuracy": 0.7243707796193984,
+          "cost_per_query": 0.15084837190238123,
+          "observe_rate": 0.12033333333333333,
+          "infer_rate": 0.543,
+          "unknown_rate": 0.33666666666666667,
+          "fail_false_coverage_infer_uncomp": 611,
+          "fail_pressure_infer_wrong": 217,
+          "fail_unknown_though_inferable": 286,
+          "fail_observe_wrong": 8
+        },
+        "iwwa": {
+          "escalation_rate_of_inferred": 0.0,
+          "escalation_rate_pressure": 0.0,
+          "unknown_recognition_uncompensable": 0.997828447339848,
+          "uncompensable_false_report_rate": 0.002171552660152009,
+          "answer_rate": 0.6146666666666667,
+          "accuracy_answered": 0.8633405639913232,
+          "accuracy_all": 0.5306666666666666,
+          "inference_accuracy": 0.8368456832087016,
+          "cost_per_query": 0.12773984213845022,
+          "observe_rate": 0.12433333333333334,
+          "infer_rate": 0.49033333333333334,
+          "unknown_rate": 0.38533333333333336,
+          "fail_false_coverage_infer_uncomp": 2,
+          "fail_pressure_infer_wrong": 166,
+          "fail_unknown_though_inferable": 67,
+          "fail_observe_wrong": 12
+        },
+        "iwwa_tau_sweep": {
+          "0.65": {
+            "cost_per_query": 0.013641046028109406,
+            "accuracy_answered": 0.8142430278884463,
+            "accuracy_all": 0.545,
+            "answer_rate": 0.6693333333333333,
+            "uncompensable_false_report_rate": 0.04234527687296417
+          },
+          "0.75": {
+            "cost_per_query": 0.08199537427748245,
+            "accuracy_answered": 0.8451143451143451,
+            "accuracy_all": 0.542,
+            "answer_rate": 0.6413333333333333,
+            "uncompensable_false_report_rate": 0.0054288816503800215
+          },
+          "0.8": {
+            "cost_per_query": 0.12773984213845022,
+            "accuracy_answered": 0.8633405639913232,
+            "accuracy_all": 0.5306666666666666,
+            "answer_rate": 0.6146666666666667,
+            "uncompensable_false_report_rate": 0.002171552660152009
+          },
+          "0.85": {
+            "cost_per_query": 0.1698982803716401,
+            "accuracy_answered": 0.8868253047011028,
+            "accuracy_all": 0.5093333333333333,
+            "answer_rate": 0.5743333333333334,
+            "uncompensable_false_report_rate": 0.0
+          },
+          "0.92": {
+            "cost_per_query": 0.23782742005520285,
+            "accuracy_answered": 0.9165545087483177,
+            "accuracy_all": 0.454,
+            "answer_rate": 0.49533333333333335,
+            "uncompensable_false_report_rate": 0.0
+          }
+        }
+      }
+    ]
+  }
+}
